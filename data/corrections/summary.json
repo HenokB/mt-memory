@@ -1,0 +1,69 @@
+{
+  "source": "AfricaNLP 2026 Wiki pairwise post-edits (hibaeloirghi/Wiki-Data)",
+  "amharic_in_this_release": false,
+  "languages": [
+    {
+      "lang": "hau",
+      "file": "WikiPairwiseHausaNEW_non_filtered_clean.csv",
+      "rows": 1563,
+      "segments": 500,
+      "majority": {
+        "HE": 475,
+        "tie": 9,
+        "MT": 16
+      },
+      "he_memories": 475,
+      "he_with_lexical_span": 447
+    },
+    {
+      "lang": "ibo",
+      "file": "WikiPairwiseIgbo_non_filtered_clean.csv",
+      "rows": 3000,
+      "segments": 1000,
+      "majority": {
+        "MT": 617,
+        "HE": 383
+      },
+      "he_memories": 383,
+      "he_with_lexical_span": 361
+    },
+    {
+      "lang": "swa",
+      "file": "WikiPairwiseSwahili_non_filtered_clean.csv",
+      "rows": 3000,
+      "segments": 1000,
+      "majority": {
+        "MT": 575,
+        "HE": 425
+      },
+      "he_memories": 425,
+      "he_with_lexical_span": 389
+    },
+    {
+      "lang": "yor",
+      "file": "WikiPairwiseYoruba_non_filtered_clean.csv",
+      "rows": 3000,
+      "segments": 835,
+      "majority": {
+        "MT": 231,
+        "HE": 593,
+        "tie": 11
+      },
+      "he_memories": 593,
+      "he_with_lexical_span": 453
+    },
+    {
+      "lang": "zul",
+      "file": "WikiPairwiseZulu_non_filtered_clean.csv",
+      "rows": 3000,
+      "segments": 1000,
+      "majority": {
+        "MT": 827,
+        "HE": 173
+      },
+      "he_memories": 173,
+      "he_with_lexical_span": 171
+    }
+  ],
+  "note": "Yoruba in the proposal is 835 segments, 593 majority post-edits, 242 majority machine translations. Strict majority here leaves ties out of the machine-translation count."
+}
