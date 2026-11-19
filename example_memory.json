@@ -1,0 +1,20 @@
+{
+  "segment_id": "1643589/2",
+  "lang": "yor",
+  "english": "In 2014, he won the silver medal in the boys' 3000 metres event at the 2014 Summer Youth Olympics held in Nanjing, China.[2][3]",
+  "mt": "Ni ọdun 2014, o gba ami-eye fadaka ni iṣẹlẹ awọn mita 3000 ti awọn ọmọkunrin ni Olimpiiki Igba ooru Ọdun 2014 ti o waye ni Nanjing, China. [1] [2]",
+  "he": "Ni ọdun 2014, o gba ami-eye fadaka ni idije mita 3000 ti awọn ọmọkunrin ni Olimpiiki Igba ooru Ọdun 2014 ti o waye ni Nanjing, China. [1] [2]",
+  "n_annotators": 3,
+  "he_votes": 3,
+  "spans": [
+    {
+      "draft": "iṣẹlẹ awọn",
+      "approved": "idije",
+      "kind": "lexical",
+      "n_annotators": 3
+    }
+  ],
+  "n_lexical_spans": 1,
+  "source_kind": "wiki_postedit",
+  "rule": "Use this correction only when the English word refers to a race or contest: write \"idije\", not \"iṣẹlẹ awọn\"."
+}
