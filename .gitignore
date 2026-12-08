@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# run artifacts
+outputs/
+logs/
+*.out
+*.err
+
+# local caches / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# optional large regenerable intermediates (keep shipped banks)
+data/hcm/raw_bcu_*.jsonl
+data/hcm/compile_inputs.jsonl
+data/postedits/

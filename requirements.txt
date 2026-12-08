@@ -1,0 +1,9 @@
+torch
+transformers>=4.45
+accelerate
+numpy
+sacrebleu
+unbabel-comet
+fasttext-wheel
+sentencepiece
+protobuf
