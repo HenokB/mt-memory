@@ -1,7 +1,7 @@
-# mt-memory
+# mt-memory, MRL comp 599
 
 Inference-time **memory-based MT adaptation** for low-resource (and expandable) languages.
-Reuse human post-edits as **sentence memory** + verified **term memory** — no CPT/SFT.
+Reuse human post-edits as **sentence memory** + verified **term memory** no CPT/SFT.
 
 Languages in the shipped banks: Hausa, Igbo, Swahili, Yoruba, Zulu (Wikipedia) + Amharic (AfriDoc).
 
@@ -66,6 +66,8 @@ Shard across GPUs with `--shard_idx` / `--num_shards` (e.g. 8-way).
 | `HCM_*` | Sentence + term memory |
 
 ## Expand to new post-edit languages
+
+With the new post edit datasets, we will expand and see it holds true for the other languages as well. 
 
 ```bash
 python code/postedits_ingest.py list-packs
