@@ -31,7 +31,7 @@ Translators expected under `MODELS_DIR`: `Qwen3.5-4B-Base`, `Qwen3.5-4B`, `Afriq
 
 ## Run (default protocol = 8-shot no-memory)
 
-Fair control is `A_flores8` (5 FLORES-dev shots + 3 retrieved FLORES neighbors).  
+Fair control is `A_flores8` (5 FLORES-dev shots + 3 retrieved FLORES neighbors).
 Memory conditions: `C_terms_gemma31b`, `HCM_ensemble`.
 
 ```bash
@@ -67,7 +67,7 @@ Shard across GPUs with `--shard_idx` / `--num_shards` (e.g. 8-way).
 
 ## Expand to new post-edit languages
 
-With the new post edit datasets, we will expand and see it holds true for the other languages as well. 
+With the new post edit datasets, we will expand and see it holds true for the other languages as well.
 
 ```bash
 python code/postedits_ingest.py list-packs

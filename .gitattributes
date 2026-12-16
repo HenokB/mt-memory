@@ -10,3 +10,4 @@ replication/upstream/* -whitespace
 *.png binary
 *.pdf binary
 *.pptx binary
+licenses/* -whitespace

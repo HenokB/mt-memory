@@ -19,3 +19,19 @@ tmp-compile.py
 tmp-prep.py
 deliverables/results-style-reference/
 *.log
+
+# Additional upstream caches and local configuration
+*.egg-info/
+venv/
+.env
+.env.*
+logs/
+*.out
+*.err
+.DS_Store
+.idea/
+.vscode/
+*.swp
+data/hcm/raw_bcu_*.jsonl
+data/hcm/compile_inputs.jsonl
+data/postedits/
