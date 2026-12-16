@@ -1,0 +1,6 @@
+torch>=2.6
+transformers>=4.51
+accelerate>=1.2
+sentence-transformers>=4.0
+sacrebleu>=2.5
+sentencepiece>=0.2

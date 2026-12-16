@@ -1,0 +1,9 @@
+{
+  "source": "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz",
+  "pool_counts": {
+    "tur": 997,
+    "ukr": 997,
+    "vie": 997
+  },
+  "description": "Keep five fixed DivEMT shots; add three hybrid-retrieved reference-only FLORES-dev examples. Exclude exact normalized sources from all DivEMT splits. This pool has no post-edit feedback."
+}

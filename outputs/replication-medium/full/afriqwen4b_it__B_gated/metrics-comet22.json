@@ -1,0 +1,4033 @@
+{
+  "run": "afriqwen4b_it__B_gated",
+  "split": "full",
+  "predictions_sha256": "dc15184b1f39080a20361713248ab4ac9194e21cced9e69d29050c30303fc726",
+  "cells": [
+    {
+      "lang": "tur",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 41.1656641435412,
+      "bleu": 11.684617705720589,
+      "comet22": 0.7501877038234688,
+      "lid_accuracy": 0.9397590361445783,
+      "lid_mean_target_probability": 0.9382373453019726,
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0"
+    },
+    {
+      "lang": "ukr",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 30.27813243820305,
+      "bleu": 10.322476201318963,
+      "comet22": 0.6965692313500198,
+      "lid_accuracy": 0.8192771084337349,
+      "lid_mean_target_probability": 0.8184322184930702,
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0"
+    },
+    {
+      "lang": "vie",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 39.035859878469985,
+      "bleu": 20.873852497431788,
+      "comet22": 0.7420934429728842,
+      "lid_accuracy": 0.8433734939759037,
+      "lid_mean_target_probability": 0.843385427631692,
+      "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "bleu_signature": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0"
+    }
+  ],
+  "comet_model": "Unbabel/wmt22-comet-da",
+  "comet_revision": "2760a223ac957f30acfb18c8aa649b01cf1d75f2",
+  "glotlid_revision": "4f3ae7047429cd39a273cd98a64e96b26a3402d7",
+  "policy": "All predictions included; SSA-COMET excluded; no statistical significance claim.",
+  "per_item": [
+    {
+      "key": "tur::flores101-main-tur-106-pe1-1",
+      "lang": "tur",
+      "comet22": 0.2155783474445343,
+      "lid_top1": "__label__sna_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8937395811080933,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995384216308594
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe1-3",
+      "lang": "tur",
+      "comet22": 0.7727131247520447,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999004065990448
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe1-4",
+      "lang": "tur",
+      "comet22": 0.7554976940155029,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.997673749923706
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe2-1",
+      "lang": "tur",
+      "comet22": 0.8765721917152405,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998965263366699
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe2-2",
+      "lang": "tur",
+      "comet22": 0.9098186492919922,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999450445175171
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe2-3",
+      "lang": "tur",
+      "comet22": 0.6782838106155396,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994052648544312
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe2-4",
+      "lang": "tur",
+      "comet22": 0.9409380555152893,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9954428672790527
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe2-1",
+      "lang": "tur",
+      "comet22": 0.7724747061729431,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9962058067321777
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe2-2",
+      "lang": "tur",
+      "comet22": 0.4153997600078583,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995854496955872
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe2-3",
+      "lang": "tur",
+      "comet22": 0.9031649827957153,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9983687996864319
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe2-4",
+      "lang": "tur",
+      "comet22": 0.8809054493904114,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996140599250793
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe2-5",
+      "lang": "tur",
+      "comet22": 0.8029278516769409,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997207522392273
+    },
+    {
+      "key": "tur::flores101-main-tur-17-pe2-1",
+      "lang": "tur",
+      "comet22": 0.91866135597229,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9986498951911926
+    },
+    {
+      "key": "tur::flores101-main-tur-17-pe2-2",
+      "lang": "tur",
+      "comet22": 0.9061108231544495,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996438026428223
+    },
+    {
+      "key": "tur::flores101-main-tur-17-pe2-3",
+      "lang": "tur",
+      "comet22": 0.953586757183075,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999121427536011
+    },
+    {
+      "key": "tur::flores101-main-tur-2-pe2-1",
+      "lang": "tur",
+      "comet22": 0.736121416091919,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9962859153747559
+    },
+    {
+      "key": "tur::flores101-main-tur-2-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8284446001052856,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998071789741516
+    },
+    {
+      "key": "tur::flores101-main-tur-2-pe2-3",
+      "lang": "tur",
+      "comet22": 0.7671973705291748,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994381070137024
+    },
+    {
+      "key": "tur::flores101-main-tur-26-pe1-1",
+      "lang": "tur",
+      "comet22": 0.8808930516242981,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993457198143005
+    },
+    {
+      "key": "tur::flores101-main-tur-26-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8691813349723816,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.998711347579956
+    },
+    {
+      "key": "tur::flores101-main-tur-26-pe1-3",
+      "lang": "tur",
+      "comet22": 0.512280285358429,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999750554561615
+    },
+    {
+      "key": "tur::flores101-main-tur-3-pe1-1",
+      "lang": "tur",
+      "comet22": 0.6201700568199158,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 6.731478788424283e-05
+    },
+    {
+      "key": "tur::flores101-main-tur-3-pe1-2",
+      "lang": "tur",
+      "comet22": 0.7920755743980408,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999602735042572
+    },
+    {
+      "key": "tur::flores101-main-tur-3-pe1-3",
+      "lang": "tur",
+      "comet22": 0.8717717528343201,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9987418055534363
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe1-1",
+      "lang": "tur",
+      "comet22": 0.9570791721343994,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995033740997314
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe1-2",
+      "lang": "tur",
+      "comet22": 0.7402649521827698,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.997856855392456
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe1-3",
+      "lang": "tur",
+      "comet22": 0.8413793444633484,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995142221450806
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe1-4",
+      "lang": "tur",
+      "comet22": 0.8582444190979004,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9985147714614868
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe1-5",
+      "lang": "tur",
+      "comet22": 0.9130474328994751,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9970090389251709
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe1-1",
+      "lang": "tur",
+      "comet22": 0.5981776714324951,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998958110809326
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe1-2",
+      "lang": "tur",
+      "comet22": 0.7377251982688904,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9989809989929199
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe1-3",
+      "lang": "tur",
+      "comet22": 0.5104135870933533,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996753931045532
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe1-4",
+      "lang": "tur",
+      "comet22": 0.7501509785652161,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9860785007476807
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe1-5",
+      "lang": "tur",
+      "comet22": 0.6693810820579529,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999871253967285
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7845891714096069,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998171925544739
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8352673649787903,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993335008621216
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe1-3",
+      "lang": "tur",
+      "comet22": 0.94305819272995,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998378753662109
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe1-4",
+      "lang": "tur",
+      "comet22": 0.8605995774269104,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9990935325622559
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe2-1",
+      "lang": "tur",
+      "comet22": 0.6193684339523315,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9965918660163879
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe2-2",
+      "lang": "tur",
+      "comet22": 0.5010901093482971,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992159008979797
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe2-3",
+      "lang": "tur",
+      "comet22": 0.683851957321167,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997900128364563
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe2-4",
+      "lang": "tur",
+      "comet22": 0.41984352469444275,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9977949261665344
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe2-5",
+      "lang": "tur",
+      "comet22": 0.29504165053367615,
+      "lid_top1": "__label__spa_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe2-1",
+      "lang": "tur",
+      "comet22": 0.7789105176925659,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9976784586906433
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe2-2",
+      "lang": "tur",
+      "comet22": 0.3747832179069519,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9983246326446533
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe2-3",
+      "lang": "tur",
+      "comet22": 0.4362708032131195,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9930537939071655
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe2-4",
+      "lang": "tur",
+      "comet22": 0.4170081317424774,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9986357688903809
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe1-1",
+      "lang": "tur",
+      "comet22": 0.6575101017951965,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992256164550781
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8090423345565796,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996355772018433
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe1-3",
+      "lang": "tur",
+      "comet22": 0.9190301895141602,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993914365768433
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe1-4",
+      "lang": "tur",
+      "comet22": 0.8946816325187683,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998298287391663
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe1-5",
+      "lang": "tur",
+      "comet22": 0.47762811183929443,
+      "lid_top1": "__label__afr_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "tur::flores101-main-tur-104-pe2-1",
+      "lang": "tur",
+      "comet22": 0.6504573225975037,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9985577464103699
+    },
+    {
+      "key": "tur::flores101-main-tur-104-pe2-2",
+      "lang": "tur",
+      "comet22": 0.804106593132019,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988908171653748
+    },
+    {
+      "key": "tur::flores101-main-tur-104-pe2-3",
+      "lang": "tur",
+      "comet22": 0.6555894613265991,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988056421279907
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe1-1",
+      "lang": "tur",
+      "comet22": 0.8924769163131714,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998965263366699
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8943064212799072,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999450445175171
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe1-3",
+      "lang": "tur",
+      "comet22": 0.6876912713050842,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994052648544312
+    },
+    {
+      "key": "tur::flores101-main-tur-13-pe1-4",
+      "lang": "tur",
+      "comet22": 0.9394378066062927,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9954428672790527
+    },
+    {
+      "key": "tur::flores101-main-tur-17-pe1-1",
+      "lang": "tur",
+      "comet22": 0.924672544002533,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9986498951911926
+    },
+    {
+      "key": "tur::flores101-main-tur-17-pe1-2",
+      "lang": "tur",
+      "comet22": 0.9117274284362793,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996438026428223
+    },
+    {
+      "key": "tur::flores101-main-tur-17-pe1-3",
+      "lang": "tur",
+      "comet22": 0.9496707916259766,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999121427536011
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7614846229553223,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9962058067321777
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe1-2",
+      "lang": "tur",
+      "comet22": 0.434855192899704,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995854496955872
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe1-3",
+      "lang": "tur",
+      "comet22": 0.9270569682121277,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9983687996864319
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe1-4",
+      "lang": "tur",
+      "comet22": 0.8858442902565002,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996140599250793
+    },
+    {
+      "key": "tur::flores101-main-tur-19-pe1-5",
+      "lang": "tur",
+      "comet22": 0.8183679580688477,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997207522392273
+    },
+    {
+      "key": "tur::flores101-main-tur-2-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7998736500740051,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9962859153747559
+    },
+    {
+      "key": "tur::flores101-main-tur-2-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8743719458580017,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998071789741516
+    },
+    {
+      "key": "tur::flores101-main-tur-2-pe1-3",
+      "lang": "tur",
+      "comet22": 0.6687033772468567,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994381070137024
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe2-1",
+      "lang": "tur",
+      "comet22": 0.8931567072868347,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993323087692261
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe2-2",
+      "lang": "tur",
+      "comet22": 0.5009082555770874,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9962513446807861
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe2-3",
+      "lang": "tur",
+      "comet22": 0.6868805885314941,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999105930328369
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe2-4",
+      "lang": "tur",
+      "comet22": 0.8951869606971741,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997430443763733
+    },
+    {
+      "key": "tur::flores101-main-tur-33-pe2-1",
+      "lang": "tur",
+      "comet22": 0.7418212294578552,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998018145561218
+    },
+    {
+      "key": "tur::flores101-main-tur-33-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8693305850028992,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9991720914840698
+    },
+    {
+      "key": "tur::flores101-main-tur-33-pe2-3",
+      "lang": "tur",
+      "comet22": 0.7038956880569458,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993094205856323
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe2-1",
+      "lang": "tur",
+      "comet22": 0.9113293290138245,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997182488441467
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe2-2",
+      "lang": "tur",
+      "comet22": 0.9297349452972412,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9965771436691284
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe2-3",
+      "lang": "tur",
+      "comet22": 0.5657790303230286,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994867444038391
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe2-4",
+      "lang": "tur",
+      "comet22": 0.7689159512519836,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999041557312012
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe2-5",
+      "lang": "tur",
+      "comet22": 0.8892955780029297,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997313618659973
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe2-1",
+      "lang": "tur",
+      "comet22": 0.9531069397926331,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999810516834259
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe2-2",
+      "lang": "tur",
+      "comet22": 0.883650541305542,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995156526565552
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe2-3",
+      "lang": "tur",
+      "comet22": 0.9297817945480347,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996905326843262
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe2-4",
+      "lang": "tur",
+      "comet22": 0.9313252568244934,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999042749404907
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe2-5",
+      "lang": "tur",
+      "comet22": 0.34084704518318176,
+      "lid_top1": "__label__zul_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.2848453479819e-05
+    },
+    {
+      "key": "tur::flores101-main-tur-81-pe2-1",
+      "lang": "tur",
+      "comet22": 0.8860857486724854,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995973706245422
+    },
+    {
+      "key": "tur::flores101-main-tur-81-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8155224323272705,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995400905609131
+    },
+    {
+      "key": "tur::flores101-main-tur-81-pe2-3",
+      "lang": "tur",
+      "comet22": 0.9221327304840088,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992862343788147
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe2-1",
+      "lang": "tur",
+      "comet22": 0.6745200157165527,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9920219779014587
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe2-2",
+      "lang": "tur",
+      "comet22": 0.5904201865196228,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9978817701339722
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe2-3",
+      "lang": "tur",
+      "comet22": 0.9161930680274963,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988799691200256
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe2-4",
+      "lang": "tur",
+      "comet22": 0.590681254863739,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998158812522888
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe1-1",
+      "lang": "tur",
+      "comet22": 0.6347755193710327,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9965918660163879
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe1-2",
+      "lang": "tur",
+      "comet22": 0.4926048815250397,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992159008979797
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe1-3",
+      "lang": "tur",
+      "comet22": 0.7289972305297852,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997900128364563
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe1-4",
+      "lang": "tur",
+      "comet22": 0.4186427891254425,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9977949261665344
+    },
+    {
+      "key": "tur::flores101-main-tur-84-pe1-5",
+      "lang": "tur",
+      "comet22": 0.28216278553009033,
+      "lid_top1": "__label__spa_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7729536890983582,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9976784586906433
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe1-2",
+      "lang": "tur",
+      "comet22": 0.401021808385849,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9983246326446533
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe1-3",
+      "lang": "tur",
+      "comet22": 0.4281710386276245,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9930537939071655
+    },
+    {
+      "key": "tur::flores101-main-tur-90-pe1-4",
+      "lang": "tur",
+      "comet22": 0.43203258514404297,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9986357688903809
+    },
+    {
+      "key": "tur::flores101-main-tur-97-pe2-1",
+      "lang": "tur",
+      "comet22": 0.7827429175376892,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9930951595306396
+    },
+    {
+      "key": "tur::flores101-main-tur-97-pe2-2",
+      "lang": "tur",
+      "comet22": 0.6722205281257629,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9970026016235352
+    },
+    {
+      "key": "tur::flores101-main-tur-97-pe2-3",
+      "lang": "tur",
+      "comet22": 0.7399691343307495,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9838289618492126
+    },
+    {
+      "key": "tur::flores101-main-tur-104-pe1-1",
+      "lang": "tur",
+      "comet22": 0.6305283308029175,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9985577464103699
+    },
+    {
+      "key": "tur::flores101-main-tur-104-pe1-2",
+      "lang": "tur",
+      "comet22": 0.7998998761177063,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988908171653748
+    },
+    {
+      "key": "tur::flores101-main-tur-104-pe1-3",
+      "lang": "tur",
+      "comet22": 0.7273920178413391,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988056421279907
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe2-1",
+      "lang": "tur",
+      "comet22": 0.20567667484283447,
+      "lid_top1": "__label__sna_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8792693614959717,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995384216308594
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe2-3",
+      "lang": "tur",
+      "comet22": 0.7511712312698364,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999004065990448
+    },
+    {
+      "key": "tur::flores101-main-tur-106-pe2-4",
+      "lang": "tur",
+      "comet22": 0.7791069149971008,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.997673749923706
+    },
+    {
+      "key": "tur::flores101-main-tur-26-pe2-1",
+      "lang": "tur",
+      "comet22": 0.8987985253334045,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993457198143005
+    },
+    {
+      "key": "tur::flores101-main-tur-26-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8579102158546448,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.998711347579956
+    },
+    {
+      "key": "tur::flores101-main-tur-26-pe2-3",
+      "lang": "tur",
+      "comet22": 0.5069341659545898,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999750554561615
+    },
+    {
+      "key": "tur::flores101-main-tur-3-pe2-1",
+      "lang": "tur",
+      "comet22": 0.6655202507972717,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 6.731478788424283e-05
+    },
+    {
+      "key": "tur::flores101-main-tur-3-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8517612814903259,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999602735042572
+    },
+    {
+      "key": "tur::flores101-main-tur-3-pe2-3",
+      "lang": "tur",
+      "comet22": 0.8764691948890686,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9987418055534363
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe1-1",
+      "lang": "tur",
+      "comet22": 0.901098906993866,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993323087692261
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe1-2",
+      "lang": "tur",
+      "comet22": 0.48592934012413025,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9962513446807861
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe1-3",
+      "lang": "tur",
+      "comet22": 0.7221152186393738,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999105930328369
+    },
+    {
+      "key": "tur::flores101-main-tur-30-pe1-4",
+      "lang": "tur",
+      "comet22": 0.9063317775726318,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997430443763733
+    },
+    {
+      "key": "tur::flores101-main-tur-33-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7721560597419739,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998018145561218
+    },
+    {
+      "key": "tur::flores101-main-tur-33-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8691124320030212,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9991720914840698
+    },
+    {
+      "key": "tur::flores101-main-tur-33-pe1-3",
+      "lang": "tur",
+      "comet22": 0.7486291527748108,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993094205856323
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe2-1",
+      "lang": "tur",
+      "comet22": 0.9550911784172058,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995033740997314
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe2-2",
+      "lang": "tur",
+      "comet22": 0.7702988982200623,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.997856855392456
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe2-3",
+      "lang": "tur",
+      "comet22": 0.8854913115501404,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995142221450806
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe2-4",
+      "lang": "tur",
+      "comet22": 0.8914774060249329,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9985147714614868
+    },
+    {
+      "key": "tur::flores101-main-tur-37-pe2-5",
+      "lang": "tur",
+      "comet22": 0.9119957685470581,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9970090389251709
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe1-1",
+      "lang": "tur",
+      "comet22": 0.9332848191261292,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997182488441467
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe1-2",
+      "lang": "tur",
+      "comet22": 0.9297349452972412,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9965771436691284
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe1-3",
+      "lang": "tur",
+      "comet22": 0.6641591191291809,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994867444038391
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe1-4",
+      "lang": "tur",
+      "comet22": 0.7806606888771057,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999041557312012
+    },
+    {
+      "key": "tur::flores101-main-tur-53-pe1-5",
+      "lang": "tur",
+      "comet22": 0.8993687033653259,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997313618659973
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe2-1",
+      "lang": "tur",
+      "comet22": 0.6206557154655457,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998958110809326
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe2-2",
+      "lang": "tur",
+      "comet22": 0.7382327318191528,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9989809989929199
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe2-3",
+      "lang": "tur",
+      "comet22": 0.5366035103797913,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996753931045532
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe2-4",
+      "lang": "tur",
+      "comet22": 0.7375139594078064,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9860785007476807
+    },
+    {
+      "key": "tur::flores101-main-tur-58-pe2-5",
+      "lang": "tur",
+      "comet22": 0.6693810820579529,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999871253967285
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe1-1",
+      "lang": "tur",
+      "comet22": 0.9636730551719666,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.999810516834259
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe1-2",
+      "lang": "tur",
+      "comet22": 0.9082780480384827,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995156526565552
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe1-3",
+      "lang": "tur",
+      "comet22": 0.9082022309303284,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996905326843262
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe1-4",
+      "lang": "tur",
+      "comet22": 0.8963752388954163,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999042749404907
+    },
+    {
+      "key": "tur::flores101-main-tur-67-pe1-5",
+      "lang": "tur",
+      "comet22": 0.3445223867893219,
+      "lid_top1": "__label__zul_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.2848453479819e-05
+    },
+    {
+      "key": "tur::flores101-main-tur-81-pe1-1",
+      "lang": "tur",
+      "comet22": 0.9277576804161072,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995973706245422
+    },
+    {
+      "key": "tur::flores101-main-tur-81-pe1-2",
+      "lang": "tur",
+      "comet22": 0.8207899928092957,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995400905609131
+    },
+    {
+      "key": "tur::flores101-main-tur-81-pe1-3",
+      "lang": "tur",
+      "comet22": 0.9289364218711853,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992862343788147
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe2-1",
+      "lang": "tur",
+      "comet22": 0.802669882774353,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998171925544739
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8595984578132629,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993335008621216
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe2-3",
+      "lang": "tur",
+      "comet22": 0.9431852102279663,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998378753662109
+    },
+    {
+      "key": "tur::flores101-main-tur-82-pe2-4",
+      "lang": "tur",
+      "comet22": 0.8660727143287659,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9990935325622559
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7846694588661194,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9920219779014587
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe1-2",
+      "lang": "tur",
+      "comet22": 0.598324716091156,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9978817701339722
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe1-3",
+      "lang": "tur",
+      "comet22": 0.9254369139671326,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988799691200256
+    },
+    {
+      "key": "tur::flores101-main-tur-83-pe1-4",
+      "lang": "tur",
+      "comet22": 0.6038511991500854,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998158812522888
+    },
+    {
+      "key": "tur::flores101-main-tur-97-pe1-1",
+      "lang": "tur",
+      "comet22": 0.7177305221557617,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9930951595306396
+    },
+    {
+      "key": "tur::flores101-main-tur-97-pe1-2",
+      "lang": "tur",
+      "comet22": 0.7192064523696899,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9970026016235352
+    },
+    {
+      "key": "tur::flores101-main-tur-97-pe1-3",
+      "lang": "tur",
+      "comet22": 0.6868684887886047,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9838289618492126
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe2-1",
+      "lang": "tur",
+      "comet22": 0.6571459174156189,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992256164550781
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe2-2",
+      "lang": "tur",
+      "comet22": 0.8156500458717346,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996355772018433
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe2-3",
+      "lang": "tur",
+      "comet22": 0.902510941028595,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993914365768433
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe2-4",
+      "lang": "tur",
+      "comet22": 0.8975436687469482,
+      "lid_top1": "__label__tur_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998298287391663
+    },
+    {
+      "key": "tur::flores101-main-tur-98-pe2-5",
+      "lang": "tur",
+      "comet22": 0.4769596457481384,
+      "lid_top1": "__label__afr_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-17-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.41914352774620056,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0040952847339212894
+    },
+    {
+      "key": "ukr::flores101-main-ukr-17-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.8479152321815491,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997479319572449
+    },
+    {
+      "key": "ukr::flores101-main-ukr-17-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6380028128623962,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9832934141159058
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.26324746012687683,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.5222905874252319,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9850718379020691
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.4828580915927887,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992687106132507
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.8486472368240356,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999988079071045
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.745705783367157,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992805123329163
+    },
+    {
+      "key": "ukr::flores101-main-ukr-2-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.9682753086090088,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999710321426392
+    },
+    {
+      "key": "ukr::flores101-main-ukr-2-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.683433473110199,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9963302612304688
+    },
+    {
+      "key": "ukr::flores101-main-ukr-2-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6007478833198547,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9989731311798096
+    },
+    {
+      "key": "ukr::flores101-main-ukr-26-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.7948910593986511,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999887943267822
+    },
+    {
+      "key": "ukr::flores101-main-ukr-26-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.9164556860923767,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997875094413757
+    },
+    {
+      "key": "ukr::flores101-main-ukr-26-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.9106643795967102,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999641180038452
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.9423894286155701,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999915361404419
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.8076314926147461,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9989637136459351
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.5051108002662659,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.8854659795761108,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 1.000003457069397
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8809654116630554,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999626874923706
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.4413262903690338,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.8116638660430908,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999986886978149
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.7901038527488708,
+      "lid_top1": "__label__rus_Cyrl",
+      "lid_correct": false,
+      "lid_target_probability": 5.430624514701776e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.9340233206748962,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996616840362549
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.6488133668899536,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997828602790833
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.9177210330963135,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999380111694336
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6617329716682434,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9980006217956543
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.5715745687484741,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 2.4768096409388818e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.6068825125694275,
+      "lid_top1": "__label__rus_Cyrl",
+      "lid_correct": false,
+      "lid_target_probability": 1.3582297469838522e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.785692572593689,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998536109924316
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.3083600699901581,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 2.1253106751828454e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.749057948589325,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995908141136169
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.6944085359573364,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992626309394836
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.9574787616729736,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995245933532715
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.7421478629112244,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.997395932674408
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.8019434809684753,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999878406524658
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.5621479153633118,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999129772186279
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.7624942660331726,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9984056353569031
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.8559995889663696,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988470673561096
+    },
+    {
+      "key": "ukr::flores101-main-ukr-81-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8774613738059998,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997881054878235
+    },
+    {
+      "key": "ukr::flores101-main-ukr-81-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.794818103313446,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9991826415061951
+    },
+    {
+      "key": "ukr::flores101-main-ukr-81-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.8330104351043701,
+      "lid_top1": "__label__rus_Cyrl",
+      "lid_correct": false,
+      "lid_target_probability": 1.0285920325259212e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.7755386233329773,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.999997615814209
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.6986539959907532,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9970534443855286
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6934813857078552,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999725818634033
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.874843418598175,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994668364524841
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.6678977012634277,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.99908047914505
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.5711970329284668,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998431205749512
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.7497190833091736,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998797178268433
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.3488176167011261,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0009818943217396736
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.5976272821426392,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9990489482879639
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.47347956895828247,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998737573623657
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6580363512039185,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999533891677856
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.5985949635505676,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9990610480308533
+    },
+    {
+      "key": "ukr::flores101-main-ukr-97-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8487964272499084,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999788999557495
+    },
+    {
+      "key": "ukr::flores101-main-ukr-97-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.8404654860496521,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995608925819397
+    },
+    {
+      "key": "ukr::flores101-main-ukr-97-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.41030097007751465,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-104-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.655743420124054,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998161196708679
+    },
+    {
+      "key": "ukr::flores101-main-ukr-104-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.736630916595459,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997337460517883
+    },
+    {
+      "key": "ukr::flores101-main-ukr-104-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6335225701332092,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998683929443359
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.5733052492141724,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999698400497437
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.4831411838531494,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.4870823919773102,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9883850812911987
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.5519928336143494,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.1779501619457733e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8640941977500916,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997907280921936
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.8881507515907288,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998192191123962
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.47470441460609436,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999591112136841
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.8075990676879883,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993996620178223
+    },
+    {
+      "key": "ukr::flores101-main-ukr-17-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.45016252994537354,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0040952847339212894
+    },
+    {
+      "key": "ukr::flores101-main-ukr-17-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.8646069169044495,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997479319572449
+    },
+    {
+      "key": "ukr::flores101-main-ukr-17-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.7144653797149658,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9832934141159058
+    },
+    {
+      "key": "ukr::flores101-main-ukr-26-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8280029892921448,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999887943267822
+    },
+    {
+      "key": "ukr::flores101-main-ukr-26-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.9108622074127197,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997875094413757
+    },
+    {
+      "key": "ukr::flores101-main-ukr-26-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.9304319024085999,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999641180038452
+    },
+    {
+      "key": "ukr::flores101-main-ukr-3-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8230063319206238,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998507499694824
+    },
+    {
+      "key": "ukr::flores101-main-ukr-3-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.2970472574234009,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-3-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.8283241391181946,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999264478683472
+    },
+    {
+      "key": "ukr::flores101-main-ukr-33-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8394948840141296,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999979734420776
+    },
+    {
+      "key": "ukr::flores101-main-ukr-33-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.8824642300605774,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999963045120239
+    },
+    {
+      "key": "ukr::flores101-main-ukr-33-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.8152758479118347,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9972355365753174
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.6558243632316589,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997828602790833
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.9001156091690063,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999380111694336
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6864868402481079,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9980006217956543
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.5379987955093384,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 2.4768096409388818e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-53-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.5990057587623596,
+      "lid_top1": "__label__rus_Cyrl",
+      "lid_correct": false,
+      "lid_target_probability": 1.3582297469838522e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.7787971496582031,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998536109924316
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.3418947160243988,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 2.1253106751828454e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6939759254455566,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995908141136169
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.6847248077392578,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992626309394836
+    },
+    {
+      "key": "ukr::flores101-main-ukr-58-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.9254233241081238,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995245933532715
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.749755322933197,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.997395932674408
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.7854225039482117,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999878406524658
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6087554097175598,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999129772186279
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.8609175086021423,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9984056353569031
+    },
+    {
+      "key": "ukr::flores101-main-ukr-67-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.7968212962150574,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9988470673561096
+    },
+    {
+      "key": "ukr::flores101-main-ukr-81-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8983665704727173,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997881054878235
+    },
+    {
+      "key": "ukr::flores101-main-ukr-81-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.7760241627693176,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9991826415061951
+    },
+    {
+      "key": "ukr::flores101-main-ukr-81-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.780013382434845,
+      "lid_top1": "__label__rus_Cyrl",
+      "lid_correct": false,
+      "lid_target_probability": 1.0285920325259212e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.6535698771476746,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.99908047914505
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.5827361941337585,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998431205749512
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.8306373953819275,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998797178268433
+    },
+    {
+      "key": "ukr::flores101-main-ukr-83-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.35872992873191833,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0009818943217396736
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.7489829063415527,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.999964714050293
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.4002724885940552,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.5116875171661377,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997977614402771
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.6603968143463135,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997314810752869
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.5971933603286743,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994599223136902
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.7054606080055237,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000016689300537
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.7150875926017761,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998828172683716
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6909803152084351,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000032186508179
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.6525895595550537,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997380375862122
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.5496711134910583,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998305439949036
+    },
+    {
+      "key": "ukr::flores101-main-ukr-104-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.6821473240852356,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998161196708679
+    },
+    {
+      "key": "ukr::flores101-main-ukr-104-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.6626136898994446,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997337460517883
+    },
+    {
+      "key": "ukr::flores101-main-ukr-104-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.6149908900260925,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998683929443359
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.5440318584442139,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999698400497437
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.5979276299476624,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.5414537191390991,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9883850812911987
+    },
+    {
+      "key": "ukr::flores101-main-ukr-106-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.6229193806648254,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.1779501619457733e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8631874322891235,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997907280921936
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.9298685193061829,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998192191123962
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.4616036117076874,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999591112136841
+    },
+    {
+      "key": "ukr::flores101-main-ukr-13-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.8119125962257385,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9993996620178223
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.2295781522989273,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.506191611289978,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9850718379020691
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.5285440683364868,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992687106132507
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.8761090636253357,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999988079071045
+    },
+    {
+      "key": "ukr::flores101-main-ukr-19-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.7806773781776428,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9992805123329163
+    },
+    {
+      "key": "ukr::flores101-main-ukr-2-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.9663837552070618,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999710321426392
+    },
+    {
+      "key": "ukr::flores101-main-ukr-2-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.6715351343154907,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9963302612304688
+    },
+    {
+      "key": "ukr::flores101-main-ukr-2-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6033651232719421,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9989731311798096
+    },
+    {
+      "key": "ukr::flores101-main-ukr-3-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8854634165763855,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998507499694824
+    },
+    {
+      "key": "ukr::flores101-main-ukr-3-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.35478031635284424,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-3-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.8103632926940918,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999264478683472
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.9315602779388428,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999915361404419
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.8052686452865601,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9989637136459351
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.5115888118743896,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-30-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.8868013024330139,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 1.000003457069397
+    },
+    {
+      "key": "ukr::flores101-main-ukr-33-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.8473235368728638,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999979734420776
+    },
+    {
+      "key": "ukr::flores101-main-ukr-33-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.8879960775375366,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999963045120239
+    },
+    {
+      "key": "ukr::flores101-main-ukr-33-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.8335209488868713,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9972355365753174
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8809654116630554,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999626874923706
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.46719443798065186,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.8107243776321411,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999986886978149
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.8103732466697693,
+      "lid_top1": "__label__rus_Cyrl",
+      "lid_correct": false,
+      "lid_target_probability": 5.430624514701776e-05
+    },
+    {
+      "key": "ukr::flores101-main-ukr-37-pe2-5",
+      "lang": "ukr",
+      "comet22": 0.9212135076522827,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9996616840362549
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8011845946311951,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.999997615814209
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.6879865527153015,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9970534443855286
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6737968325614929,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999725818634033
+    },
+    {
+      "key": "ukr::flores101-main-ukr-82-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.8551902174949646,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994668364524841
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.7474489212036133,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.999964714050293
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.40103089809417725,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.500052273273468,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997977614402771
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.6855432391166687,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997314810752869
+    },
+    {
+      "key": "ukr::flores101-main-ukr-84-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.5945760011672974,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9994599223136902
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.5986964106559753,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9990489482879639
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.5212817788124084,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998737573623657
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.6548895239830017,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999533891677856
+    },
+    {
+      "key": "ukr::flores101-main-ukr-90-pe2-4",
+      "lang": "ukr",
+      "comet22": 0.6261873841285706,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9990610480308533
+    },
+    {
+      "key": "ukr::flores101-main-ukr-97-pe2-1",
+      "lang": "ukr",
+      "comet22": 0.8716827034950256,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9999788999557495
+    },
+    {
+      "key": "ukr::flores101-main-ukr-97-pe2-2",
+      "lang": "ukr",
+      "comet22": 0.8823643326759338,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9995608925819397
+    },
+    {
+      "key": "ukr::flores101-main-ukr-97-pe2-3",
+      "lang": "ukr",
+      "comet22": 0.3051275908946991,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe1-1",
+      "lang": "ukr",
+      "comet22": 0.7105410099029541,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000016689300537
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe1-2",
+      "lang": "ukr",
+      "comet22": 0.7496731281280518,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998828172683716
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe1-3",
+      "lang": "ukr",
+      "comet22": 0.7592466473579407,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000032186508179
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe1-4",
+      "lang": "ukr",
+      "comet22": 0.7029440402984619,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9997380375862122
+    },
+    {
+      "key": "ukr::flores101-main-ukr-98-pe1-5",
+      "lang": "ukr",
+      "comet22": 0.5222848057746887,
+      "lid_top1": "__label__ukr_Cyrl",
+      "lid_correct": true,
+      "lid_target_probability": 0.9998305439949036
+    },
+    {
+      "key": "vie::flores101-main-vie-104-pe1-1",
+      "lang": "vie",
+      "comet22": 0.7089583277702332,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-104-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8386306166648865,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-104-pe1-3",
+      "lang": "vie",
+      "comet22": 0.5216463208198547,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 3.5807632229989395e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe1-1",
+      "lang": "vie",
+      "comet22": 0.7932478785514832,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe1-2",
+      "lang": "vie",
+      "comet22": 0.9280087351799011,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe1-3",
+      "lang": "vie",
+      "comet22": 0.8543711304664612,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000075101852417
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe1-4",
+      "lang": "vie",
+      "comet22": 0.8765760660171509,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe2-1",
+      "lang": "vie",
+      "comet22": 0.8496742248535156,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe2-2",
+      "lang": "vie",
+      "comet22": 0.5495041012763977,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8744840025901794,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8205583095550537,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009536743164
+    },
+    {
+      "key": "vie::flores101-main-vie-17-pe1-1",
+      "lang": "vie",
+      "comet22": 0.8520005345344543,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-17-pe1-2",
+      "lang": "vie",
+      "comet22": 0.9058675765991211,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-17-pe1-3",
+      "lang": "vie",
+      "comet22": 0.8218407034873962,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe1-1",
+      "lang": "vie",
+      "comet22": 0.7878285050392151,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000005841255188
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8038056492805481,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe1-3",
+      "lang": "vie",
+      "comet22": 0.8489280343055725,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000073909759521
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe1-4",
+      "lang": "vie",
+      "comet22": 0.8993571400642395,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe1-5",
+      "lang": "vie",
+      "comet22": 0.850300669670105,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000094175338745
+    },
+    {
+      "key": "vie::flores101-main-vie-2-pe1-1",
+      "lang": "vie",
+      "comet22": 0.781471312046051,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-2-pe1-2",
+      "lang": "vie",
+      "comet22": 0.27618345618247986,
+      "lid_top1": "__label__sna_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "vie::flores101-main-vie-2-pe1-3",
+      "lang": "vie",
+      "comet22": 0.6090224981307983,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-26-pe2-1",
+      "lang": "vie",
+      "comet22": 0.7660966515541077,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-26-pe2-2",
+      "lang": "vie",
+      "comet22": 0.8700965046882629,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-26-pe2-3",
+      "lang": "vie",
+      "comet22": 0.9229927062988281,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-3-pe2-1",
+      "lang": "vie",
+      "comet22": 0.6980765461921692,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-3-pe2-2",
+      "lang": "vie",
+      "comet22": 0.4801194369792938,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.2704263099294621e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-3-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8606303334236145,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe1-1",
+      "lang": "vie",
+      "comet22": 0.9223236441612244,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe1-2",
+      "lang": "vie",
+      "comet22": 0.6155731081962585,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 4.530499427346513e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe1-3",
+      "lang": "vie",
+      "comet22": 0.9098151326179504,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe1-4",
+      "lang": "vie",
+      "comet22": 0.5439738631248474,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-33-pe2-1",
+      "lang": "vie",
+      "comet22": 0.20631469786167145,
+      "lid_top1": "__label__ibo_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.0000003385357559e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-33-pe2-2",
+      "lang": "vie",
+      "comet22": 0.8776898384094238,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-33-pe2-3",
+      "lang": "vie",
+      "comet22": 0.7578451633453369,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000083446502686
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe1-1",
+      "lang": "vie",
+      "comet22": 0.8964956998825073,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000091791152954
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8300382494926453,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe1-3",
+      "lang": "vie",
+      "comet22": 0.9308077692985535,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe1-4",
+      "lang": "vie",
+      "comet22": 0.4170629680156708,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 3.265630584792234e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe1-5",
+      "lang": "vie",
+      "comet22": 0.8877826929092407,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe1-1",
+      "lang": "vie",
+      "comet22": 0.9480801224708557,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe1-2",
+      "lang": "vie",
+      "comet22": 0.9358434081077576,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000044107437134
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe1-3",
+      "lang": "vie",
+      "comet22": 0.6074524521827698,
+      "lid_top1": "__label__fra_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.00769730124739e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe1-4",
+      "lang": "vie",
+      "comet22": 0.27671384811401367,
+      "lid_top1": "__label__ibo_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.0000003385357559e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe1-5",
+      "lang": "vie",
+      "comet22": 0.2802566885948181,
+      "lid_top1": "__label__ibo_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe1-1",
+      "lang": "vie",
+      "comet22": 0.7405080795288086,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe1-2",
+      "lang": "vie",
+      "comet22": 0.5669927000999451,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.000104151462437585
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe1-3",
+      "lang": "vie",
+      "comet22": 0.7016088366508484,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000083446502686
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe1-4",
+      "lang": "vie",
+      "comet22": 0.9058325290679932,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000087022781372
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe1-5",
+      "lang": "vie",
+      "comet22": 0.7048701643943787,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000089406967163
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe1-1",
+      "lang": "vie",
+      "comet22": 0.6831063628196716,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 2.976968426082749e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8798405528068542,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe1-3",
+      "lang": "vie",
+      "comet22": 0.9123849868774414,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe1-4",
+      "lang": "vie",
+      "comet22": 0.8993796706199646,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe2-1",
+      "lang": "vie",
+      "comet22": 0.6818944811820984,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe2-2",
+      "lang": "vie",
+      "comet22": 0.861735463142395,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8819426894187927,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009536743164
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe2-4",
+      "lang": "vie",
+      "comet22": 0.7371533513069153,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-97-pe2-1",
+      "lang": "vie",
+      "comet22": 0.4758608639240265,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-97-pe2-2",
+      "lang": "vie",
+      "comet22": 0.7402130961418152,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-97-pe2-3",
+      "lang": "vie",
+      "comet22": 0.5773948431015015,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe1-1",
+      "lang": "vie",
+      "comet22": 0.8456771969795227,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe1-2",
+      "lang": "vie",
+      "comet22": 0.574306845664978,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe1-3",
+      "lang": "vie",
+      "comet22": 0.8091519474983215,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-13-pe1-4",
+      "lang": "vie",
+      "comet22": 0.8076335787773132,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009536743164
+    },
+    {
+      "key": "vie::flores101-main-vie-26-pe1-1",
+      "lang": "vie",
+      "comet22": 0.8429955840110779,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-26-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8321815729141235,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-26-pe1-3",
+      "lang": "vie",
+      "comet22": 0.9230623841285706,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-3-pe1-1",
+      "lang": "vie",
+      "comet22": 0.680537223815918,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-3-pe1-2",
+      "lang": "vie",
+      "comet22": 0.46984222531318665,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.2704263099294621e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-3-pe1-3",
+      "lang": "vie",
+      "comet22": 0.9001302123069763,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-33-pe1-1",
+      "lang": "vie",
+      "comet22": 0.20502077043056488,
+      "lid_top1": "__label__ibo_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.0000003385357559e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-33-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8570196032524109,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-33-pe1-3",
+      "lang": "vie",
+      "comet22": 0.7937014698982239,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000083446502686
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe2-1",
+      "lang": "vie",
+      "comet22": 0.24193763732910156,
+      "lid_top1": "__label__sna_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe2-2",
+      "lang": "vie",
+      "comet22": 0.7845316529273987,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe2-3",
+      "lang": "vie",
+      "comet22": 0.895150363445282,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8656253218650818,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe2-5",
+      "lang": "vie",
+      "comet22": 0.7537044882774353,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-81-pe2-1",
+      "lang": "vie",
+      "comet22": 0.8107960224151611,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-81-pe2-2",
+      "lang": "vie",
+      "comet22": 0.7945790886878967,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000079870224
+    },
+    {
+      "key": "vie::flores101-main-vie-81-pe2-3",
+      "lang": "vie",
+      "comet22": 0.7063773274421692,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe1-1",
+      "lang": "vie",
+      "comet22": 0.6190764307975769,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8242146968841553,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe1-3",
+      "lang": "vie",
+      "comet22": 0.8780069351196289,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009536743164
+    },
+    {
+      "key": "vie::flores101-main-vie-83-pe1-4",
+      "lang": "vie",
+      "comet22": 0.7173712253570557,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe2-1",
+      "lang": "vie",
+      "comet22": 0.4780373275279999,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009536743164
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe2-2",
+      "lang": "vie",
+      "comet22": 0.8230687975883484,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe2-3",
+      "lang": "vie",
+      "comet22": 0.6826211810112,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe2-4",
+      "lang": "vie",
+      "comet22": 0.6948223114013672,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009298324585
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe2-5",
+      "lang": "vie",
+      "comet22": 0.7010182738304138,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-97-pe1-1",
+      "lang": "vie",
+      "comet22": 0.4728299677371979,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-97-pe1-2",
+      "lang": "vie",
+      "comet22": 0.7525157332420349,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-97-pe1-3",
+      "lang": "vie",
+      "comet22": 0.5075687766075134,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe2-1",
+      "lang": "vie",
+      "comet22": 0.5654197335243225,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 3.7218458601273596e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe2-2",
+      "lang": "vie",
+      "comet22": 0.6358875036239624,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8724139332771301,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8119478821754456,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000056028366089
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe2-5",
+      "lang": "vie",
+      "comet22": 0.7627605199813843,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe2-1",
+      "lang": "vie",
+      "comet22": 0.8055747151374817,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000072717666626
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe2-2",
+      "lang": "vie",
+      "comet22": 0.7774932384490967,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe2-3",
+      "lang": "vie",
+      "comet22": 0.780231237411499,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe2-4",
+      "lang": "vie",
+      "comet22": 0.7313176989555359,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-104-pe2-1",
+      "lang": "vie",
+      "comet22": 0.7439360618591309,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-104-pe2-2",
+      "lang": "vie",
+      "comet22": 0.8321805000305176,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-104-pe2-3",
+      "lang": "vie",
+      "comet22": 0.595005452632904,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 3.5807632229989395e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-17-pe2-1",
+      "lang": "vie",
+      "comet22": 0.8701591491699219,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-17-pe2-2",
+      "lang": "vie",
+      "comet22": 0.9093632102012634,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-17-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8092221021652222,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe2-1",
+      "lang": "vie",
+      "comet22": 0.7504809498786926,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000005841255188
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe2-2",
+      "lang": "vie",
+      "comet22": 0.8412182927131653,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8532421588897705,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000073909759521
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8882167339324951,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-19-pe2-5",
+      "lang": "vie",
+      "comet22": 0.8572144508361816,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000094175338745
+    },
+    {
+      "key": "vie::flores101-main-vie-2-pe2-1",
+      "lang": "vie",
+      "comet22": 0.7349211573600769,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-2-pe2-2",
+      "lang": "vie",
+      "comet22": 0.27317216992378235,
+      "lid_top1": "__label__sna_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "vie::flores101-main-vie-2-pe2-3",
+      "lang": "vie",
+      "comet22": 0.63107830286026,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe2-1",
+      "lang": "vie",
+      "comet22": 0.9270657896995544,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe2-2",
+      "lang": "vie",
+      "comet22": 0.5957338213920593,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 4.530499427346513e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe2-3",
+      "lang": "vie",
+      "comet22": 0.9133154153823853,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-30-pe2-4",
+      "lang": "vie",
+      "comet22": 0.5391808152198792,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe2-1",
+      "lang": "vie",
+      "comet22": 0.8965428471565247,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000091791152954
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe2-2",
+      "lang": "vie",
+      "comet22": 0.8419428467750549,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe2-3",
+      "lang": "vie",
+      "comet22": 0.9309059381484985,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe2-4",
+      "lang": "vie",
+      "comet22": 0.4269631803035736,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 3.265630584792234e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-37-pe2-5",
+      "lang": "vie",
+      "comet22": 0.8767786622047424,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe2-1",
+      "lang": "vie",
+      "comet22": 0.9449324011802673,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe2-2",
+      "lang": "vie",
+      "comet22": 0.9513415694236755,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000044107437134
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe2-3",
+      "lang": "vie",
+      "comet22": 0.6856076121330261,
+      "lid_top1": "__label__fra_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.00769730124739e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe2-4",
+      "lang": "vie",
+      "comet22": 0.24593356251716614,
+      "lid_top1": "__label__ibo_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 1.0000003385357559e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-53-pe2-5",
+      "lang": "vie",
+      "comet22": 0.2770654261112213,
+      "lid_top1": "__label__ibo_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe2-1",
+      "lang": "vie",
+      "comet22": 0.7217407822608948,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe2-2",
+      "lang": "vie",
+      "comet22": 0.5602471828460693,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.000104151462437585
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe2-3",
+      "lang": "vie",
+      "comet22": 0.686987578868866,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000083446502686
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8802187442779541,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000087022781372
+    },
+    {
+      "key": "vie::flores101-main-vie-58-pe2-5",
+      "lang": "vie",
+      "comet22": 0.7048701643943787,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000089406967163
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe1-1",
+      "lang": "vie",
+      "comet22": 0.24555489420890808,
+      "lid_top1": "__label__sna_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 0.0
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8132202625274658,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe1-3",
+      "lang": "vie",
+      "comet22": 0.9215919971466064,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe1-4",
+      "lang": "vie",
+      "comet22": 0.9062605500221252,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-67-pe1-5",
+      "lang": "vie",
+      "comet22": 0.8426626324653625,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-81-pe1-1",
+      "lang": "vie",
+      "comet22": 0.8805502653121948,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-81-pe1-2",
+      "lang": "vie",
+      "comet22": 0.8018067479133606,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000079870224
+    },
+    {
+      "key": "vie::flores101-main-vie-81-pe1-3",
+      "lang": "vie",
+      "comet22": 0.7744110226631165,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe2-1",
+      "lang": "vie",
+      "comet22": 0.6984215378761292,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 2.976968426082749e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe2-2",
+      "lang": "vie",
+      "comet22": 0.9007669687271118,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe2-3",
+      "lang": "vie",
+      "comet22": 0.9026603102684021,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-82-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8996720314025879,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe1-1",
+      "lang": "vie",
+      "comet22": 0.495873361825943,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009536743164
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe1-2",
+      "lang": "vie",
+      "comet22": 0.861650824546814,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe1-3",
+      "lang": "vie",
+      "comet22": 0.6502768397331238,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe1-4",
+      "lang": "vie",
+      "comet22": 0.7390192151069641,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.000009298324585
+    },
+    {
+      "key": "vie::flores101-main-vie-84-pe1-5",
+      "lang": "vie",
+      "comet22": 0.7255597114562988,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe1-1",
+      "lang": "vie",
+      "comet22": 0.8271524906158447,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000072717666626
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe1-2",
+      "lang": "vie",
+      "comet22": 0.7775049805641174,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000096559524536
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe1-3",
+      "lang": "vie",
+      "comet22": 0.7321450710296631,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-90-pe1-4",
+      "lang": "vie",
+      "comet22": 0.739020049571991,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe1-1",
+      "lang": "vie",
+      "comet22": 0.5713852047920227,
+      "lid_top1": "__label__eng_Latn",
+      "lid_correct": false,
+      "lid_target_probability": 3.7218458601273596e-05
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe1-2",
+      "lang": "vie",
+      "comet22": 0.6882001161575317,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe1-3",
+      "lang": "vie",
+      "comet22": 0.8994321227073669,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe1-4",
+      "lang": "vie",
+      "comet22": 0.8210322856903076,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000056028366089
+    },
+    {
+      "key": "vie::flores101-main-vie-98-pe1-5",
+      "lang": "vie",
+      "comet22": 0.7127818465232849,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe2-1",
+      "lang": "vie",
+      "comet22": 0.8107382655143738,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000098943710327
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe2-2",
+      "lang": "vie",
+      "comet22": 0.9283261895179749,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000097751617432
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe2-3",
+      "lang": "vie",
+      "comet22": 0.8472563624382019,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000075101852417
+    },
+    {
+      "key": "vie::flores101-main-vie-106-pe2-4",
+      "lang": "vie",
+      "comet22": 0.8425657153129578,
+      "lid_top1": "__label__vie_Latn",
+      "lid_correct": true,
+      "lid_target_probability": 1.0000100135803223
+    }
+  ]
+}

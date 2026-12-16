@@ -1,0 +1,11 @@
+{
+  "memory": "data\\audited\\medium\\tur\\memory.jsonl",
+  "shots": "data\\audited\\medium\\tur\\shots.jsonl",
+  "evaluation": "data\\audited\\medium\\tur\\evaluation.jsonl",
+  "shots_count": 5,
+  "exclude_documents": true,
+  "output": "data\\audited\\medium\\tur\\pilot-output",
+  "model": "REPLACE_WITH_LOCAL_MODEL",
+  "embedding_model": "REPLACE_WITH_LOCAL_QWEN_EMBEDDING",
+  "chat": true
+}

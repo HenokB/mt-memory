@@ -1,0 +1,1 @@
+Original outputs preserved without semantic filtering. All 1752 segments yielded accepted pairs. Zero substring failures. This does not establish semantic correctness. Pilot flags remain in ../pilot/pilot-review.csv, including personal fears modifier loss and honeymoon phase scope. No independent native-speaker verification performed.

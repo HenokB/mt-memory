@@ -1,0 +1,25 @@
+﻿lang,segment_id,domain,en_lower,en_phrase,he_phrase,is_fix,scope
+tur,flores101-main-tur-100-pe1-1,divemt,re-entry shock,Re-entry shock,Yeniden giriş şoku,False,universal
+tur,flores101-main-tur-100-pe1-1,divemt,culture shock,culture shock,kültür şoku,False,universal
+tur,flores101-main-tur-100-pe1-1,divemt,honeymoon phase,honeymoon phase,balayı evresi,False,universal
+tur,flores101-main-tur-100-pe1-1,divemt,lasts longer,lasts longer,daha uzun sürer,False,universal
+tur,flores101-main-tur-100-pe1-1,divemt,more severe,more severe,daha şiddetli,False,universal
+ukr,flores101-main-ukr-100-pe1-1,divemt,re-entry shock,Re-entry shock,Шок від повернення додому,True,contextual
+ukr,flores101-main-ukr-100-pe1-1,divemt,culture shock,culture shock,культурний шок,False,universal
+ukr,flores101-main-ukr-100-pe1-1,divemt,honeymoon phase,honeymoon phase,фаза медового місяця,True,universal
+ukr,flores101-main-ukr-100-pe1-1,divemt,lasts longer,lasts longer,триває довше,False,universal
+ukr,flores101-main-ukr-100-pe1-1,divemt,more severe,more severe,проходити складніше,True,contextual
+tur,flores101-main-tur-100-pe1-2,divemt,travellers,Travellers,gezginler,False,universal
+tur,flores101-main-tur-100-pe1-2,divemt,readjusting,readjusting,yeniden uyum sağlamakta,False,universal
+tur,flores101-main-tur-100-pe1-2,divemt,native culture,native culture,kendi kültürlerine,False,contextual
+tur,flores101-main-tur-100-pe1-2,divemt,hard time,hard time,zorlanırlar,False,contextual
+ukr,flores101-main-ukr-100-pe1-2,divemt,easy time adjusting,easy time adjusting,легко адаптуватися,False,universal
+ukr,flores101-main-ukr-100-pe1-2,divemt,new culture,new culture,нової культури,False,universal
+ukr,flores101-main-ukr-100-pe1-2,divemt,hard time readjusting,hard time readjusting,важко пристосовуються,False,universal
+ukr,flores101-main-ukr-100-pe1-2,divemt,native culture,native culture,рідної культури,False,universal
+vie,flores101-main-vie-10-pe2-2,divemt,ashamed of,ashamed of,đáng xấu hổ,False,universal
+vie,flores101-main-vie-10-pe2-2,divemt,personal fears,personal fears,nỗi sợ hãi,False,universal
+vie,flores101-main-vie-10-pe2-2,divemt,dislikes,dislikes,ghét bỏ,False,universal
+vie,flores101-main-vie-10-pe2-1,divemt,travelling by plane,Travelling by plane,Di chuyển bằng máy bay,True,universal
+vie,flores101-main-vie-10-pe2-1,divemt,scary experience,scary experience,trải nghiệm đáng sợ,False,universal
+vie,flores101-main-vie-10-pe2-1,divemt,all ages and backgrounds,all ages and backgrounds,mọi độ tuổi và hoàn cảnh,False,universal

@@ -1,0 +1,27 @@
+{
+  "raw_counts": {
+    "tur": 2402,
+    "ukr": 2400,
+    "vie": 2518
+  },
+  "aggregated_counts": {
+    "tur": 1857,
+    "ukr": 2095,
+    "vie": 2009
+  },
+  "segments_with_pairs": {
+    "ukr": 584,
+    "tur": 584,
+    "vie": 584
+  },
+  "input_counts": {
+    "tur": 584,
+    "ukr": 584,
+    "vie": 584
+  },
+  "substring_failures": 0,
+  "semantic_status": "Not independently verified; retain original pairs, flag separately.",
+  "coverage_note": "Missing segments have no saved pairs; upstream does not log zero-output completion.",
+  "job_id": "12219307",
+  "status": "COMPLETED 0:0"
+}

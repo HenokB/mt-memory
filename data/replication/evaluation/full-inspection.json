@@ -1,0 +1,131 @@
+{
+  "split": "full",
+  "expected_per_condition": 498,
+  "scores": [
+    {
+      "lang": "tur",
+      "condition": "A_clean",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 55.824639007814355,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 0
+    },
+    {
+      "lang": "ukr",
+      "condition": "A_clean",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 42.85587991103424,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 0
+    },
+    {
+      "lang": "vie",
+      "condition": "A_clean",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 55.40821491644113,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 0
+    },
+    {
+      "lang": "tur",
+      "condition": "B_gated",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 56.11146847949195,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 142,
+      "with_terms": 0
+    },
+    {
+      "lang": "ukr",
+      "condition": "B_gated",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 43.93527782673697,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 142,
+      "with_terms": 0
+    },
+    {
+      "lang": "vie",
+      "condition": "B_gated",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 56.68779322303631,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 142,
+      "with_terms": 0
+    },
+    {
+      "lang": "tur",
+      "condition": "C_terms_gemma31b",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 55.35000184699642,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 36
+    },
+    {
+      "lang": "ukr",
+      "condition": "C_terms_gemma31b",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 42.99989145668495,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 48
+    },
+    {
+      "lang": "vie",
+      "condition": "C_terms_gemma31b",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 55.31901142612787,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 54
+    },
+    {
+      "lang": "tur",
+      "condition": "HCM_gemma31b",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 55.39228771513418,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 142,
+      "with_terms": 36
+    },
+    {
+      "lang": "ukr",
+      "condition": "HCM_gemma31b",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 44.32554648331637,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 142,
+      "with_terms": 48
+    },
+    {
+      "lang": "vie",
+      "condition": "HCM_gemma31b",
+      "n": 166,
+      "empty": 0,
+      "chrf_plus_plus": 56.489321232997625,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 142,
+      "with_terms": 54
+    }
+  ],
+  "limitations": [
+    "No statistical significance or paired uncertainty analysis performed.",
+    "SSA-COMET not computed.",
+    "No native-speaker review or target-language identification yet."
+  ]
+}

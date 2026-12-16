@@ -1,0 +1,20 @@
+{
+  "job_id": "12227335",
+  "status": "COMPLETED 0:0; 1992 predictions copied locally; paired checks passed",
+  "stages": [
+    "retrieval",
+    "prompt audit",
+    "18-item 4-condition generation pilot"
+  ],
+  "translator": "Qwen/Qwen3.5-4B-Base",
+  "batch_size": 8,
+  "remote_log": "eval-full-12227335.log",
+  "runtime": "managed Python3.12; shared site-packages; expandable allocator; use_kernels=False for embedding and translator",
+  "previous_job_id": "12226956",
+  "previous_failure": "Offline optional rotary kernel fetch in embedding loader",
+  "pilot_job_id": "12227094",
+  "pilot_status": "COMPLETED 0:0; operational checks passed",
+  "expected_predictions": 1992,
+  "reference_rows_per_condition": 498,
+  "unique_sources_per_language": 83
+}

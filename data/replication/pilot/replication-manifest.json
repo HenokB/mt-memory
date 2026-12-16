@@ -1,0 +1,12 @@
+{
+  "upstream_commit": "2a00bc65",
+  "input_sha256": "25bbc14564981f2d2d8fe9b2aaaffd7905f4801493b36bc7b888b298c2a23689",
+  "rows": 6,
+  "limit_per_language": 2,
+  "prompt_and_generation": "unchanged upstream gemma31b",
+  "target_stopwords": "No new target stopword lists: upstream defaults to empty for these languages.",
+  "files": {
+    "hcm_llm_compile.py": "903be6ae448d879252c860ca55205cf5f5b762558718eb8bd54627d18e656d0d",
+    "hcm_prep.py": "fbe39699c9c1c5ba77cc6d39ea4e5d34293626fc2883112d7c6df08f48b767e3"
+  }
+}

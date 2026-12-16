@@ -1,0 +1,51 @@
+{
+  "models": [
+    {
+      "translator": "qwen4b_base",
+      "repo_id": "Qwen/Qwen3.5-4B-Base",
+      "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+      "local_name": "Qwen3.5-4B-Base"
+    },
+    {
+      "translator": "afriqwen4b_base",
+      "repo_id": "McGill-NLP/AfriqueQwen3.5-4B-50Langs",
+      "revision": "ea443ca5e6674e17c271fb66e54e3282fe78d21a",
+      "local_name": "AfriqueQwen3.5-4B-50Langs"
+    },
+    {
+      "translator": "gemma31b_base",
+      "repo_id": "google/gemma-4-31B",
+      "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+      "local_name": "Gemma-4-31B"
+    },
+    {
+      "translator": "qwen4b_it",
+      "repo_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "local_name": "Qwen3.5-4B"
+    },
+    {
+      "translator": "afriqwen4b_it",
+      "repo_id": "McGill-NLP/AfriqueQwen3.5-4B-50Langs-Instruct-v1",
+      "revision": "0ff0ff64853f73e7065d6f743585309ad87755d3",
+      "local_name": "AfriqueQwen3.5-4B-50Langs-Instruct-v1"
+    },
+    {
+      "translator": "gemma12b_it",
+      "repo_id": "google/gemma-4-12B-it",
+      "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+      "local_name": "Gemma-4-12B-it"
+    }
+  ],
+  "conditions": [
+    "A_zero",
+    "A_clean",
+    "A_flores8",
+    "B_gated",
+    "C_terms_gemma31b",
+    "HCM_gemma31b"
+  ],
+  "reuse": "Existing qwen4b_base five-shot and memory predictions preserved; only add zero/eight-shot outputs.",
+  "pilot_gate": "Inspect each model pilot before its full run.",
+  "eightshot": "5 fixed DivEMT exemplars +3 reference-only retrieved FLORES-dev examples; not post-edits."
+}

@@ -1,0 +1,11 @@
+{
+  "memory": "data\\audited\\medium\\vie\\memory.jsonl",
+  "shots": "data\\audited\\medium\\vie\\shots.jsonl",
+  "evaluation": "data\\audited\\medium\\vie\\evaluation.jsonl",
+  "shots_count": 5,
+  "exclude_documents": true,
+  "output": "data\\audited\\medium\\vie\\pilot-output",
+  "model": "REPLACE_WITH_LOCAL_MODEL",
+  "embedding_model": "REPLACE_WITH_LOCAL_QWEN_EMBEDDING",
+  "chat": true
+}

@@ -1,0 +1,15 @@
+{
+  "job_id": "12215003",
+  "status": "COMPLETED",
+  "exit_code": "0:0",
+  "input_segments": 6,
+  "accepted_pairs": 24,
+  "per_language": {
+    "tur": 9,
+    "ukr": 9,
+    "vie": 6
+  },
+  "substring_validation_failures": 0,
+  "semantic_review": "Not independently verified; substring matches do not establish translation correctness. Vietnamese personal fears -> noi so hai omits personal.",
+  "runtime_change": "use_kernels=False disables optional external activation kernels; standard PyTorch implementation. Model, BF16, prompt, batch size16 and greedy decoding unchanged."
+}

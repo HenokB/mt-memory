@@ -1,0 +1,13 @@
+﻿lang,condition,n,empty,chrf_plus_plus,signature,with_sentences,with_terms
+tur,A_clean,166,0,55.824639007814355,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0,0
+ukr,A_clean,166,0,42.85587991103424,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0,0
+vie,A_clean,166,0,55.40821491644113,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0,0
+tur,B_gated,166,0,56.11146847949195,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,142,0
+ukr,B_gated,166,0,43.93527782673697,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,142,0
+vie,B_gated,166,0,56.68779322303631,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,142,0
+tur,C_terms_gemma31b,166,0,55.35000184699642,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0,36
+ukr,C_terms_gemma31b,166,0,42.99989145668495,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0,48
+vie,C_terms_gemma31b,166,0,55.31901142612787,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0,54
+tur,HCM_gemma31b,166,0,55.39228771513418,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,142,36
+ukr,HCM_gemma31b,166,0,44.32554648331637,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,142,48
+vie,HCM_gemma31b,166,0,56.489321232997625,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,142,54

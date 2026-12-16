@@ -1,0 +1,72 @@
+{
+  "split": "pilot",
+  "translator": "qwen4b_base",
+  "expected_per_condition": 18,
+  "scores": [
+    {
+      "lang": "tur",
+      "condition": "A_zero",
+      "n": 6,
+      "empty": 0,
+      "chrf_plus_plus": 18.789976266920636,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 0
+    },
+    {
+      "lang": "ukr",
+      "condition": "A_zero",
+      "n": 6,
+      "empty": 1,
+      "chrf_plus_plus": 8.998162731040559,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 0
+    },
+    {
+      "lang": "vie",
+      "condition": "A_zero",
+      "n": 6,
+      "empty": 1,
+      "chrf_plus_plus": 19.17670747547278,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 0,
+      "with_terms": 0
+    },
+    {
+      "lang": "tur",
+      "condition": "A_flores8",
+      "n": 6,
+      "empty": 0,
+      "chrf_plus_plus": 57.47311702827499,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 6,
+      "with_terms": 0
+    },
+    {
+      "lang": "ukr",
+      "condition": "A_flores8",
+      "n": 6,
+      "empty": 0,
+      "chrf_plus_plus": 43.05590966389696,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 6,
+      "with_terms": 0
+    },
+    {
+      "lang": "vie",
+      "condition": "A_flores8",
+      "n": 6,
+      "empty": 0,
+      "chrf_plus_plus": 49.77198106818056,
+      "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+      "with_sentences": 6,
+      "with_terms": 0
+    }
+  ],
+  "limitations": [
+    "Pilot scores do not establish reliable gains.",
+    "SSA-COMET not computed.",
+    "No native-speaker review or target-language identification yet."
+  ]
+}

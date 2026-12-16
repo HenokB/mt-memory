@@ -1,0 +1,330 @@
+{
+  "n": 54,
+  "changed": 26,
+  "rows": [
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль.<turn|><turn|>\n\n*Alternative versions depending on the desired tone:*\n*   **More literal:** Для «Спрінкбокс» це завершило серію з п'яти поразкових матчів.\n*   **Sporting style:** Це допомогло «Спрінкам» перервати серію з пяти поразок поспіль.*<turn|><turn|> (Note: \"Springboks\" is often transliterated as «Спрінгабо",
+      "cleaned": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль.",
+      "parser_v2": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "İçerik teorileri, insanları neyin harekete geçirdiğini veya onlara neyin hitap ettiğini bulmaya odaklanır.<turn|><turn|>\n\n**Alternatif (Daha akademik):**\nİçerik kuramları, insanları neyinnin motive ettiğini veya onlara nelerin cazip geldiğini belirlemeye odaklanır.<turn|>\n\n*Not: \"What makes people tick\" deyimi, birinin davranışlarının arkasındaki temel motivasyonu veya onu neyin harekete/tepki vermeye ittiğini ifade eden bir kalıptır.*<turn|><turn|>",
+      "cleaned": "İçerik teorileri, insanları neyin harekete geçirdiğini veya onlara neyin hitap ettiğini bulmaya odaklanır.",
+      "parser_v2": "İçerik teorileri, insanları neyin harekete geçirdiğini veya onlara neyin hitap ettiğini bulmaya odaklanır."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Дослідження показали, що жінки мають у два рази більше шансів захворіти на розсіяний склероз, ніж чоловіки.<turn|><turn|>\n\n*Alternative (more formal):*\nДослідження виявили, що ймовірність розвитку розсіяного склерозу у жінок у два рази вища, ніж у чоловіків.<turn|><turn|>\n\n**Note on terminology:** \"MS\" in a medical context is usually translated as **розсіяний склероз** (multiple sclerosis).<turn|><turn|>thought\n<channel|>Дослідження показали/виявили, що ж",
+      "cleaned": "Дослідження показали/виявили, що ж",
+      "parser_v2": "Дослідження показали, що жінки мають у два рази більше шансів захворіти на розсіяний склероз, ніж чоловіки."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi.<turn|><turn|>\n\n*(Alternatif olarak: Bakanlık, Apple'in raporu erteleme kararını \"gerçekten pişmanlık verici\" bularak karşılık verdi.)*<turn|><turn|>thought\n<channel|>The ministry responded by calling Apple's postponement of the report \"truly regrettable.\"\n\nTurkish: **Bakanlık, raporun Apple tarafından ertelenmesini \"gerçekte üzücü\" (veya \"gerçekten acınası\") olarak",
+      "cleaned": "The ministry responded by calling Apple's postponement of the report \"truly regrettable.\"",
+      "parser_v2": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Ось кілька варіантів перекладу залежно від контексту (більш формальний або спортивний):\n\n**Варіант 1 (найбільш природний для спортивних новин):**\nФінальний рахунок — 21:20, перемога з однією очкою, яка перервала серію з 15 перемог поспіль у складі «All Blacks».\n\n**Варінт 2 (більш прямий):**\nКінцевий рахунок склав 21:10, що стало перемогою з од",
+      "cleaned": "Ось кілька варіантів перекладу залежно від контексту (більш формальний або спортивний):",
+      "parser_v2": "Фінальний рахунок — 21:20, перемога з однією очкою, яка перервала серію з 15 перемог поспіль у складі «All Blacks»."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti.<turn|><turn|>thought\n<channel|><|channel>thought\n<channel|>Japonya Ekonomi Ticaret ve Sanayii Bakanlığı (METİ), cihazlarla ilgili gerçekleşen 27 kazanın farkında olduğunu söyledi.<turn|><turn|>\n\n*(Alternatif olarak daha resmi bir ifadeyle:)*\nJaponya Ekonomi ve Ticaret Bakanlığı (METE), söz konusu cihazlarla bağlantılı 27 kazayı bildiğini açıkladı.<turn|><turn|>_\n<eos><pad><pad><pad>",
+      "cleaned": "Japonya Ekonomi Ticaret ve Sanayii Bakanlığı (METİ), cihazlarla ilgili gerçekleşen 27 kazanın farkında olduğunu söyledi.",
+      "parser_v2": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir.<turn|><turn|>thought\n<channel|>Alternatif olarak şu şekilde de çevrilebilir:\n\n**\"Bu teoriler, bireylerin yetişkinliğe erişirken içselleştirdıkları belirli ihtiyaçlara ve ya da arzulara sahip olduğunu ileri sürmektedir.\"**<turn|><turn|><|channel>thought\n<channel|><|channel>thought\n<channel|>Bu teoriler, kişilerin yetişkinliğe ulaşırken içselleştirdiği belirli ihtiyaçlara ve",
+      "cleaned": "Bu teoriler, kişilerin yetişkinliğe ulaşırken içselleştirdiği belirli ihtiyaçlara ve",
+      "parser_v2": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã nắm được thông tin về 27 vụ tai nạn liên quan đến các thiết bị này.<turn|><turn|>\n\n*Hoặc cách dịch khác trang trọng hơn:*\nBộ Kinh tế, Công thương và Công nghiệp Nhật bản (METI) tuyên bố rằng họ đã ghi nhận 27 vụ việc liên quan đến các loại thiết bị này._<turn|><turn|><eos><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>",
+      "cleaned": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã nắm được thông tin về 27 vụ tai nạn liên quan đến các thiết bị này.",
+      "parser_v2": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã nắm được thông tin về 27 vụ tai nạn liên quan đến các thiết bị này."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Geçen hafta METI, Apple'ın şirkete \"ciddi olmayan\" olarak nitelendirdiği 34 ek aşırı ısınma vakasından haberdar olduğunu duyurdu.<turn|><turn|>\n\n*(Alternatif ve daha resmi bir çeviri:)*\nGeçen hafta bakanlık (METI), Apple'ın şirketi 34 ek cihazın aşırı ısındığına dair bilgilendirdiğini ve şirketin bu durumları \"ciddi olmayanlar\" kategorisinde değerlendirdiğini açıkladı.<turn|><turn|>\n\n**Not:** \"METI\" Japonya'daki Ekonomi, Ticaret ve Sanayi Bakanlığı'nı ifade ettiği için metnin bağlamına göre \"bakanlık\" olarak da çevrilebilir",
+      "cleaned": "Geçen hafta METI, Apple'ın şirkete \"ciddi olmayan\" olarak nitelendirdiği 34 ek aşırı ısınma vakasından haberdar olduğunu duyurdu.",
+      "parser_v2": "Geçen hafta METI, Apple'ın şirkete \"ciddi olmayan\" olarak nitelendirdiği 34 ek aşırı ısınma vakasından haberdar olduğunu duyurdu."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Depending on the desired tone, here are a few ways to translate this sentence into Vietnamese:\n\n**Option 1: Natural/Standard (Recommended)**\n> Trong hệ thống vận chuyển năng động này, mọi người đều có sự kết nối và hỗ trợ lẫn nhau với một hệ thống giao thông dựa trên xe cá nhân.\n\n**Option 2: More formal (Academic/Technical)**\n> Trong phương thức vận tải linh hoạt này, mỗi cá nhân đều được kết nối và hỗ trì cho một hệ thống vận chuyển dựa trên nền tảng xe riêng.\n\n**Option ortion 3: Slightly more literal**\n> Trong dịch vụ trung chuyển năng động này mọi người bằng cách nào đó đều kết nối với, và hỗ trợ, một hệ thống",
+      "cleaned": "Depending on the desired tone, here are a few ways to translate this sentence into Vietnamese:",
+      "parser_v2": "Depending on the desired tone, here are a few ways to translate this sentence into Vietnamese:"
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Tuần trước, METI thông báo rằng Apple đã báo cáo với họ về 34 trường hợp quá nhiệt bổ sung, những trường hợp mà công ty gọi là \"không nghiêm trọng\".<turn|><turn|>\n\n**Giải thích từ ngữ:**\n*   **METI:** Bộ Thương mại, Kinh tế và Công nghiệp Nhật Bản (thường giữ nguyên tên viết tắt).\n*   **Overheating incidents:** Các trường hợp/sự cố quá nhiệt.\n*   **Non-serious:** Không nghiêm trọng.<turn|><turn|>thought\n<channel|>Tuần trước, Bộ Thương mại, Công nghiệp và Năng lượng Nhật Bản (METI) thông báo rằng Apple cho biết có thêm 34 trường hơp quá nhiệt, những sự cố mà công",
+      "cleaned": "Tuần trước, Bộ Thương mại, Công nghiệp và Năng lượng Nhật Bản (METI) thông báo rằng Apple cho biết có thêm 34 trường hơp quá nhiệt, những sự cố mà công",
+      "parser_v2": "Tuần trước, METI thông báo rằng Apple đã báo cáo với họ về 34 trường hợp quá nhiệt bổ sung, những trường hợp mà công ty gọi là \"không nghiêm trọng\"."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Arızalı iPodların aşırı ısınması nedeniyle yaklaşık 60 vaka bildirilmiş olup, bu durum toplamda altı yangına neden olmuş ve dört kişide hafif yanıklara yol açmıştır.<turn|><turn|>thought\n<channel|>Alternatif olarak şu şekilde de çevrilebilir:\n\n**\"Arızalı iPod'ların aşırı ısındığına dair yaklaşık 60 rapor alınırken, bu durum toplam altı yangına sebep oldu ve dört kişide küçük çaplı yanıklar meydana getirdi.\"**<turn|><turn|><|channel>thought\n<channel|><|channel>thought\n<channel|>**\"Arızayı nedeniyle aşırı ısınan yaklaşık 60 iPod vakası bildirilmiş; bu durum toplamda 6 yangına neden olurken 4",
+      "cleaned": "**\"Arızayı nedeniyle aşırı ısınan yaklaşık 60 iPod vakası bildirilmiş; bu durum toplamda 6 yangına neden olurken 4",
+      "parser_v2": "Arızalı iPodların aşırı ısınması nedeniyle yaklaşık 60 vaka bildirilmiş olup, bu durum toplamda altı yangına neden olmuş ve dört kişide hafif yanıklara yol açmıştır."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Có khoảng 60 trường hợp máy iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ.<turn|><turn|>\n\n**Các phương án dịch khác tùy vào ngữ cảnh:**\n*   *Trang trọng hơn:* \"Đã có khoảng 60 báo cáo về việc các thiết bị iPod gặp lỗi gây quá nhiệt, làm phát sinh sáu vụ cháy và khiến bốn người chịu thương tích do bỏng nhẹ.\"\n*   *Ngắn gọn hơn:* \"Khoảng 60 trường hơp iPod bị lỗi quá nhiệt đã được ghi nhận, gây ra 6 vụ cháy và làm 4 người bị bỏng ở mức độ nhẹ.\"<turn|><turn|>",
+      "cleaned": "Có khoảng 60 trường hợp máy iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ.",
+      "parser_v2": "Có khoảng 60 trường hợp máy iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Склероз розсіяний (МС) — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва.<turn|><turn|>\n\n*(Note: In Ukrainian medical contexts, \"MS\" is usually expanded to \"Склероз множинний\" or \"Склероз розсіяний\".)*<turn|><turn|>\n\n**Alternative version (more literal):**\nМС — це хвороба, яка вражає центральна нервова систему, що складаєся з мозку, спинномозкового стовпа та зорового nerva.<turn|><turn|>\n\n**Recommended version (natural medical phrasing):**",
+      "cleaned": "Склероз розсіяний (МС) — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва.",
+      "parser_v2": "Склероз розсіяний (МС) — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Південна Африка перемогла команду «All Blacks» (Нова Зеландія) у матчі з регбі-юніон у рамках турніру Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка.<turn|><turn|>thought\n<channel|>Південна Америка перемогла команду «Алл Блакс» (Нова Зелândia) у матчі зі регбі-юзюн у межах турніру Tri-Nations на стадіоні Роял Бафокенг у Рустенбургу, Південна Африкa.<turn|><turn|>\n<eos><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>",
+      "cleaned": "Південна Америка перемогла команду «Алл Блакс» (Нова Зелândia) у матчі зі регбі-юзюн у межах турніру Tri-Nations на стадіоні Роял Бафокенг у Рустенбургу, Південна Африкa.",
+      "parser_v2": "Південна Африка перемогла команду «All Blacks» (Нова Зеландія) у матчі з регбі-юніон у рамках турніру Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Here are a few ways to translate this sentence into Vietnamese, depending on the desired level of formality:\n\n**Option 1: Natural/Standard (Recommended)**\n> Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ bằng xe hơi để đến nơi làm việc và lướt qua những người khác đang trên đường đến nơi mà họ vừa mới rời đi.\n\n**Option 2: Slightly more formal/Literary**\n> Mỗi buổi sáng, dòng người rời khỏi các thị trấn nhỏ trên ô tô để đến nơi làm làm việc, và họ đi ngang qua những người khác vốn đang hướng về nơi mà họ vừa rời khỏi.\n\n**Option. 3: Concise**\n> Mỗi sáng có những người lái xe rời thị trấn nhỏ đến chỗ",
+      "cleaned": "Here are a few ways to translate this sentence into Vietnamese, depending on the desired level of formality:",
+      "parser_v2": "> Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ bằng xe hơi để đến nơi làm việc và lướt qua những người khác đang trên đường đến nơi mà họ vừa mới rời đi."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Dưới đây là các phương án dịch từ tiếng Anh sang tiếng Việt tùy theo văn phong bạn mong muốn:\n\n**1. Văn phong trang trọng, học thuật (Sát nghĩa nhất):**\n> \"Khoa học hiện nay chỉ ra rằng nền kinh tế carbon khổng lồ này đã làm lệch khỏi sinh quyển một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua.\"\n\n**2. Văn phong tự nhiên, dễ hiểu hơn:**\n> \"Các nghiên cứu khoa học hiện nay cho thấy nền kinh tế dựa trên carbon quy mô lớn này đã đẩy sinh quyển ra khỏi trạng thái ổn định – trạng thái vốn đã duy trì sự tiến hóa của loài người trong suốt hai mươi triệu năm qua.\" *(",
+      "cleaned": "Dưới đây là các phương án dịch từ tiếng Anh sang tiếng Việt tùy theo văn phong bạn mong muốn:",
+      "parser_v2": "1. Văn phong trang trọng, học thuật (Sát nghĩa nhất):"
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Ось кілька варіантів перекладу, залежно від бажаного стилю:\n\n**Варіант 1 (Найбільш точний та літературний):**\nУ Сполучених Штатах Америки зафіксовано приблизно 400 001 випадок розсіяного склерозу, що робить це захворювання провідною неврологічною хворобою серед дорослих молодого та середнього віку.\n\n**Варінт 2 (Більш офіційний/медичний):**\nНа території Сполучених Штатів Америки відомо близько 400,001 випадку розсіяного скलेрозу (РС), що є основною неврологічною патологі",
+      "cleaned": "Ось кілька варіантів перекладу, залежно від бажаного стилю:",
+      "parser_v2": "У Сполучених Штатах Америки зафіксовано приблизно 400 001 випадок розсіяного склерозу, що робить це захворювання провідною неврологічною хворобою серед дорослих молодого та середнього віку."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль.<turn|><turn|>\n\n*(Примітка: залежно від контексту, також можна використати: «Для «Спрінбокс» це перервало серію з п'яти матчів, програних поспіль».)*<turn|><turn|>\n\n---\n**Повний переклад для зручності:**\n\nEnglish: Why would an organization want to go through the time consuming process of establishing a learning organization? One goal for putting organizational learning concepts into practice is innovation",
+      "cleaned": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль.",
+      "parser_v2": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "İçerik teorileri, insanları neyin harekete geçirdiği veya onlara neyin hitap ettiği üzerine odaklanır.<turn|><turn|>\n\n*(Alternatif olarak: İçerik teorileri; insanları neyin motive ettiği veya onlara neyinin cazip geldiği üzerine yoğunlaşır.)*<turn|><turn|>thought\n<channel|>İçerik kuramları (veya teorileri), insanları neyin hareket ettirdiği ya da onlara neyin cazip geldiği üzerinde yoğunlaşır.<turn|><turn|>\n\n*Not: \"What makes people tick\" deyimi, birini neyin harekete",
+      "cleaned": "İçerik kuramları (veya teorileri), insanları neyin hareket ettirdiği ya da onlara neyin cazip geldiği üzerinde yoğunlaşır.",
+      "parser_v2": "İçerik teorileri, insanları neyin harekete geçirdiği veya onlara neyin hitap ettiği üzerine odaklanır."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi.<turn|><turn|>\n\n*(Alternatif olarak: Bakanlık, Apple'in raporu erteleme kararını \"gerçekten pişmanlık verici\" olarak tanımlayarak karşılık verdi.)*<turn|><turn|>\n\n**Not:** Cümledeki \"regrettable\" kelimesi bağlama göre \"üzücü\", \"pişmanlık verici\", \"maalesef\" veya \"tahammül edilemez\" gibi anlamlara gelebilir; ancak resmi",
+      "cleaned": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi.",
+      "parser_v2": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Дослідження показали, що жінки мають у два рази більше шансів захворіти на розсіяний склероз, ніж чоловіки.<turn|><turn|>\n\n*(Примітка: \"MS\" у медичному контексті зазвичай розшифровується як Multiple Sclerosis — розсіяний скलेроз).*<turn|><turn|>\n\n**Альтернативний варіант (якщо потрібно залишити абревіатуру):**\nДослідження показали/виявили, що жінки вдвічі частіше страждають на MS, ніж чоловіки (у два рази ча",
+      "cleaned": "Дослідження показали, що жінки мають у два рази більше шансів захворіти на розсіяний склероз, ніж чоловіки.",
+      "parser_v2": "Дослідження показали, що жінки мають у два рази більше шансів захворіти на розсіяний склероз, ніж чоловіки."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Остаточний рахунок став переможним з відривом у один бал — 21 до 20, що поклало край 15-річній серії перемог команди «All Blacks».<turn|><turn|>\n\n*(Примітка: У контексті спорту \"winning streak\" зазвичай перекладається як \"серія перемог\". Якщо мається на увазі саме кількість ігор, то \"серія з 15 перемог\".)*<turn|><turn|>\n\n**Варіант із більш природним звучанням:**\nФінальний рахунок — 21:",
+      "cleaned": "Остаточний рахунок став переможним з відривом у один бал — 21 до 20, що поклало край 15-річній серії перемог команди «All Blacks».",
+      "parser_v2": "Остаточний рахунок став переможним з відривом у один бал — 21 до 20, що поклало край 15-річній серії перемог команди «All Blacks»."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti.<turn|><turn|>\n\n*(Not: Cümlenin bağlamına göre \"said\" ifadesi için \"belirtti\", \"ifade etti\" veya \"açıkladı\" kelimeleri kullanılabilir.)*<turn|><turn|>thought\n<channel|>English: Japan's Ministry of Economy, Trade and Industry (METI) said that it had been aware of 27 accidents related to the devices.\nTurkish: Japonya Ekonomi, Ticare ve Sanayi Bakanı",
+      "cleaned": "English: Japan's Ministry of Economy, Trade and Industry (METI) said that it had been aware of 27 accidents related to the devices.",
+      "parser_v2": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir.<turn|><turn|>\n\n*(Alternatif olarak daha akıcı bir çeviri: \"Bu teoriler, bireylerin yetişkinliğe erişirken içselleştirdiği belirli ihtiyaç ve/veya arzulara sahip olduklarını göstermektedir.\")*<turn|><turn|>\n\n**Not:** Metindeki \"organizational learning\" ifadesi için ilk cümlede \"eğitim kurumu\" (educational institution) yerine **\"ö",
+      "cleaned": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir.",
+      "parser_v2": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Geçen hafta METI, Apple'ın şirketin \"ciddi olmayan\" olarak adlandırdığı 34 ek aşırı ısınma olayından kendisini haberdar ettiğini duyurdu.<turn|><turn|>\n\n*(Not: Cümlenin akışına göre \"Apple'ın kendisine bildirdiği\" veya \"Apple tarafından bildirilen\" şeklinde de çevrilebilir; ancak orijinal metne en sadık hali budur.)*<turn|><turn|>thought\n<channel|>English: Last week, METI announced that Apple had informed it of 34 additional overheating incidents, which the company called \"non-serious.\"",
+      "cleaned": "English: Last week, METI announced that Apple had informed it of 34 additional overheating incidents, which the company called \"non-serious.\"",
+      "parser_v2": "Geçen hafta METI, Apple'ın şirketin \"ciddi olmayan\" olarak adlandırdığı 34 ek aşırı ısınma olayından kendisini haberdar ettiğini duyurdu."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã ghi nhận 27 vụ tai nạn liên quan đến các thiết bị này.<turn|><turn|>\n\n*(Lưu ý: Tùy vào ngữ cảnh cụ thể của từ \"devices\", bạn có thể thay thế bằng \"thiết bị\" hoặc \"thiết bị điện tử\" nếu cần rõ ràng hơn).*<turn|><turn|>thought\n<channel|>Bộ Kinh tế, Công thương Nhật Bản (METİ) cho biết họ ghi nhận được 27 vụ việc liên quan đến các loại thiết bị này.\n\n*(Hoặc phương án dịch sát nghĩa hơn):*\nBộ Kinh tế, Ngoại thương và Công nghiệp Nhật bản (METI) phát biểu rằng họ đã nắm",
+      "cleaned": "Bộ Kinh tế, Công thương Nhật Bản (METİ) cho biết họ ghi nhận được 27 vụ việc liên quan đến các loại thiết bị này.",
+      "parser_v2": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã ghi nhận 27 vụ tai nạn liên quan đến các thiết bị này."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Trong hệ thống vận chuyển năng động này, mọi người đều có sự kết nối và hỗ trợ lẫn nhau với một hệ thống giao thông dựa trên xe hơi cá nhân.<turn|><turn|>\n\n*(Lưu ý: Tùy vào ngữ cảnh cụ thể của đoạn văn, từ \"shuttle\" có thể hiểu là \"xe đưa đón\" hoặc \"hệ thống vận chuyển\", nhưng trong cấu trúc câu này, \"transport shuttle\" thường ám chỉ một mô hình/hệ thống vận tải đang vận hành).*<turn|><turn|>\n\n**Một số phương án dịch khác cho câu cuối:**\n*   *Cách dịch sát nghĩa hơn:* Trong hệ thống vận chuyển linh hoạt này, mọi người bằng cách nào đó đều kết nối và hỗ đỡ một hệ thống vận tải",
+      "cleaned": "Trong hệ thống vận chuyển năng động này, mọi người đều có sự kết nối và hỗ trợ lẫn nhau với một hệ thống giao thông dựa trên xe hơi cá nhân.",
+      "parser_v2": "Trong hệ thống vận chuyển năng động này, mọi người đều có sự kết nối và hỗ trợ lẫn nhau với một hệ thống giao thông dựa trên xe hơi cá nhân."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Yaklaşık 60 adet arızalı iPod'un aşırı ısındığı rapor edilmiş olup, bu durum toplamda altı yangına neden olmuş ve dört kişide hafif yanıklara yol açmıştır.<turn|><turn|>\n\n*(Not: Metnin genelindeki akademik/kurumsal üslubu korumak adına \"malfunctioning\" için \"arızalı\", \"minor burns\" için ise \"hafif yanıklar\" ifadeleri tercih edilmiştir.)*<turn|><turn|>thought\n<channel|>English: Around 60 cases of malfunctioning iPods overheating have been reported, causing a total of six fires and leaving four people with minor burns.\nTurkish: Yaklaşık 61 adet arızalı ve aşırı ısınan iPod vakası rapor",
+      "cleaned": "English: Around 60 cases of malfunctioning iPods overheating have been reported, causing a total of six fires and leaving four people with minor burns.",
+      "parser_v2": "Yaklaşık 60 adet arızalı iPod'un aşırı ısındığı rapor edilmiş olup, bu durum toplamda altı yangına neden olmuş ve dört kişide hafif yanıklara yol açmıştır."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Tuần trước, METI thông báo rằng Apple đã báo cáo thêm 34 sự cố quá nhiệt khác, những sự cố mà công ty gọi là \"không nghiêm trọng\".<turn|><turn|>\n\n*(Note: Depending on the context of \"non-serious\", you could also use \"không đáng kể\" or \"không nguy hiểm\".)*<turn|><turn|>thought\n<channel|>Tuần trước, Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) thông báo rằng Apple cho biết có thêm 34 trường hợp quá nhiệt, những sự cố này được công ty gọi là “không nghiêm trọng”.<turn|><turn|>\n\n*(Lưu ý: Tùy vào ngữ cảnh cụ thể của từ \"non-serious\" trong văn bản gốc, bạn có",
+      "cleaned": "Tuần trước, Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) thông báo rằng Apple cho biết có thêm 34 trường hợp quá nhiệt, những sự cố này được công ty gọi là “không nghiêm trọng”.",
+      "parser_v2": "Tuần trước, METI thông báo rằng Apple đã báo cáo thêm 34 sự cố quá nhiệt khác, những sự cố mà công ty gọi là \"không nghiêm trọng\"."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Khoảng 60 trường hợp máy nghe nhạc iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ.<turn|><turn|>\n\n*(Note: Depending on the context of \"malfunctioning,\" you could also use \"trục trặc\" instead of \"bị lỗi\".)*<turn|><turn|>thought\n<channel|>Khoảng 64 trường hợp máy nghe nhac iPod bị lỗi gây nóng quá mức đã được báo cáo; nguyên nhân dẫn đến tổng cộng 6 vụ hỏa hoan và khiến 4 người bị bỏng ở mức độ nhẹ.<turn|><turn|> (Or more naturally: **Khoảng 6 trường hợp máy nghe chơi iPod bị lỗi gây phát nhiệt quá",
+      "cleaned": "Khoảng 64 trường hợp máy nghe nhac iPod bị lỗi gây nóng quá mức đã được báo cáo; nguyên nhân dẫn đến tổng cộng 6 vụ hỏa hoan và khiến 4 người bị bỏng ở mức độ nhẹ.",
+      "parser_v2": "Khoảng 60 trường hợp máy nghe nhạc iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "MS — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва.<turn|><turn|>\n\n*(Примітка: У медичному контексті \"brain\" зазвичай перекладається як \"головний мозок\", а \"optic nerve\" — як \"зоровий нерв\")*<turn|><turn|>\n\n**Важливо:** В оригінальному англійському тексті вказано \"the brain, the spinal cord and the optic nerve\". Хоча анатомічно центральна нервова система складається з головно-спинкового мозку (brain and spinal cord), а зоровий нерв є частиною периферичної",
+      "cleaned": "MS — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва.",
+      "parser_v2": "MS — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Південна Африка перемогла команду «All Blacks» (Нова Зеландія) у матчі з регбі за кубок Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка.<turn|><turn|>thought\n<channel|>Південна Америка перемогла команду «Алл Блакс» (Нова Зелันдія) у матчі зі регбі за Кубок Трі Націй на стадіоні Роял Бафокенг у Рустенбургу, Південна Африкa.<turn|><turn|>thought>Південна Африка перемогла команду «Aлл Блакс», що представляє Нову Зеландію, у матчі",
+      "cleaned": "Південна Америка перемогла команду «Алл Блакс» (Нова Зелันдія) у матчі зі регбі за Кубок Трі Націй на стадіоні Роял Бафокенг у Рустенбургу, Південна Африкa.",
+      "parser_v2": "Південна Африка перемогла команду «All Blacks» (Нова Зеландія) у матчі з регбі за кубок Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ ở vùng nông thôn bằng ô tô để đến nơi làm việc và lướt qua những người khác, những người có điểm đến là nơi mà họ vừa mới rời đi.<turn|><turn|>\n\n*(Lưu ý: Bạn có thể thay \"lướt qua\" bằng \"đi ngang qua\" tùy vào ngữ cảnh muốn nhấn mạnh sự chuyển động).*<turn|><turn|>thought\n<channel|>Mỗi sáng, người dân rời khỏi những thị trấn nhỏ ở vùng nông quê bằng ô tô để đi đến nơi làm việc, và họ đi ngang qua những người khác – những người có điểm dừng chân là nơi mà họ (nhóm người đầu tiên) vừa mới rời đi trước đó.<turn|><turn|>\n\n*Hoặc",
+      "cleaned": "Mỗi sáng, người dân rời khỏi những thị trấn nhỏ ở vùng nông quê bằng ô tô để đi đến nơi làm việc, và họ đi ngang qua những người khác – những người có điểm dừng chân là nơi mà họ (nhóm người đầu tiên) vừa mới rời đi trước đó.",
+      "parser_v2": "Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ ở vùng nông thôn bằng ô tô để đến nơi làm việc và lướt qua những người khác, những người có điểm đến là nơi mà họ vừa mới rời đi."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Khoa học hiện nay chỉ ra rằng nền kinh tế carbon khổng lồ này đã làm lệch khỏi sinh quyển một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua.<turn|><turn|>\n\n*(Hoặc phương án dịch trau chuốt hơn: Khoa học hiện nay cho thấy nền kinh tế dựa trên carbon quy mô lớn này đã làm xáo trộn sinh quyển, khiến nó rời khỏi trạng thái ổn định từng duy trì sự tiến hóa của loài người trong suốt hai mươi triệu năm qua.)*<turn|><turn|>\n\n**Lưu ý:** Trong câu gốc tiếng Anh là \"two million years\" (2 triệu năm), nhưng nếu bạn muốn sát nghĩa nhất với văn bản gốc thì dùng \"hai triệu năm\".<turn|><turn|>",
+      "cleaned": "Khoa học hiện nay chỉ ra rằng nền kinh tế carbon khổng lồ này đã làm lệch khỏi sinh quyển một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua.",
+      "parser_v2": "Khoa học hiện nay chỉ ra rằng nền kinh tế carbon khổng lồ này đã làm lệch khỏi sinh quyển một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "У Сполучених Штатах Америки відомо приблизно 400 001 випадок розсіяного склерозу (РС), що робить цю хворобу провідною неврологічною патологією серед молодих та людей середнього віку.<turn|><turn|>\n\n*(Note: While the English text says \"400,00,0\" which is a typo for 400,100 or 400k, I have translated it as \"400 100\" or simply kept the numerical flow consistent with standard Ukrainian formatting).*<turn|><turn|>\n\n**Alternative (more literal to the number provided):**\nУ Сполучених Сполучених Штатів Америки відомо приблизна кількість у",
+      "cleaned": "У Сполучених Штатах Америки відомо приблизно 400 001 випадок розсіяного склерозу (РС), що робить цю хворобу провідною неврологічною патологією серед молодих та людей середнього віку.",
+      "parser_v2": "У Сполучених Штатах Америки відомо приблизно 400 001 випадок розсіяного склерозу (РС), що робить цю хворобу провідною неврологічною патологією серед молодих та людей середнього віку."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль.<turn|><turn|>\n\n*(Примітка: залежно від контексту, також можна використати: «Для \"Спрінгбокс\" це перервало серію з п'яти матчів, програних поспіль».)*<turn|><turn|>thought\n<channel|>Для «Спрінбокс» це перервало низку з п'яти поспіль програних матчів.<turn|><turn|>\n\n*Примітка: Залежно від бажаного стилю, також можна виколасти:*\n*",
+      "cleaned": "Для «Спрінбокс» це перервало низку з п'яти поспіль програних матчів.",
+      "parser_v2": "Для «Спрінгбокс» це поставило крапку у серії з п'яти поразок поспіль."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "İçerik teorileri, insanları neyin harekete geçirdiği veya onlara neyin hitap ettiği üzerine odaklanır.<turn|><turn|>\n\n*(Alternatif olarak: İçerik teorileri; insanları neyin motive ettiği veya onlara neyinin cazip geldiği üzerine yoğunlaşır.)*<turn|><turn|>thought\n<channel|>İçerik kuramları (veya teorileri), insanları neyin hareket ettirdiği ya da onlara neyin cazip geldiği üzerinde yoğunlaşır.<turn|><turn|>\n\n*Not: \"What makes people tick\" deyimi, birini neyin harekete geçtiğini, onu neyin motive etti",
+      "cleaned": "İçerik kuramları (veya teorileri), insanları neyin hareket ettirdiği ya da onlara neyin cazip geldiği üzerinde yoğunlaşır.",
+      "parser_v2": "İçerik teorileri, insanları neyin harekete geçirdiği veya onlara neyin hitap ettiği üzerine odaklanır."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Yaklaşık 60 adet arızalı iPod'un aşırı ısındığı rapor edilmiş olup, bu durum toplamda altı yangına neden olmuş ve dört kişide hafif yanıklara yol açmıştır.<turn|><turn|>\n\n*(Not: Metnin genel bağlamı akademik/kurumsal olduğu için \"malfunctioning\" ifadesi \"arızalı\", \"overheating\" ise \"aşırı ısınma\" olarak çevrilmiştir.)*<turn|><turn|>thought\n<channel|>İşte metinlerin Türkçe çevirileri:\n\n**English:** Why would an organization want to go through the time consuming process of establishing a learning organization? One goal for putting",
+      "cleaned": "İşte metinlerin Türkçe çevirileri:",
+      "parser_v2": "Yaklaşık 60 adet arızalı iPod'un aşırı ısındığı rapor edilmiş olup, bu durum toplamda altı yangına neden olmuş ve dört kişide hafif yanıklara yol açmıştır."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Khoảng 60 trường hợp máy nghe nhạc iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ.<turn|><turn|>\n\n*(Note: Depending on the context of \"malfunctioning,\" you could also use \"trường hợp iPod gặp sự cố\" or \"lỗi kỹ thuật trên iPod\".)*<turn|><turn|>thought\n<channel|>Khoảng 64 trường hợp máy nghe nhac iPod bị lỗi gây nóng quá mức đã được báo cáo; nguyên nhân dẫn đến tổng cộng 6 vụ hỏa hoại và khiến 4 người bị bỏng ở mức độ",
+      "cleaned": "Khoảng 64 trường hợp máy nghe nhac iPod bị lỗi gây nóng quá mức đã được báo cáo; nguyên nhân dẫn đến tổng cộng 6 vụ hỏa hoại và khiến 4 người bị bỏng ở mức độ",
+      "parser_v2": "Khoảng 60 trường hợp máy nghe nhạc iPod bị lỗi gây quá nhiệt đã được báo cáo, dẫn đến tổng cộng sáu vụ hỏa hoạn và khiến bốn người bị bỏng nhẹ."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi.<turn|><turn|>\n\n*(Not: Cümlenin bağlamına göre \"truly regrettable\" ifadesi için \"pişmanlık verici\" veya \"maalesef üzücü\" gibi alternatifler de kullanılabilir.)*<turn|><turn|>thought\n<channel|>English: The ministry responded by calling Apple's postponement of the report \"truly regrettable.\"\nTurkish: Bakanlık, Apple'in raporu erteleme kararını \"gerçekten pişmanlık verici/üzücü\" olarak niteley",
+      "cleaned": "English: The ministry responded by calling Apple's postponement of the report \"truly regrettable.\"",
+      "parser_v2": "Bakanlık, Apple'ın raporu ertelemesini \"gerçekten üzücü\" olarak nitelendirerek yanıt verdi."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Geçen hafta METI, Apple'ın şirkete \"ciddi olmayan\" olarak nitelendirdiği 34 ek aşırı ısınma olayı hakkında bilgi verdiğini duyurdu.<turn|><turn|>\n\n*(Not: Cümlenin akışına göre alternatif olarak şu şekilde de çevrilebilir:)*\n*Geçen hafta bakanlık (METI), Apple'ın şirketi 34 ek cihazın aşırı ısındığına dair bilgilendirdiğini ve şirketin bu olayları \"ciddi olmayanlar\" kategorisinde değerlendirdiğini açıkladı.*<turn|><turn|>\n\n**Not:** \"METI\" Japonya'daki",
+      "cleaned": "Geçen hafta METI, Apple'ın şirkete \"ciddi olmayan\" olarak nitelendirdiği 34 ek aşırı ısınma olayı hakkında bilgi verdiğini duyurdu.",
+      "parser_v2": "Geçen hafta METI, Apple'ın şirkete \"ciddi olmayan\" olarak nitelendirdiği 34 ek aşırı ısınma olayı hakkında bilgi verdiğini duyurdu."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Tuần trước, METI thông báo rằng Apple đã báo cáo thêm 34 sự cố quá nhiệt khác, những sự cố mà công ty gọi là \"không nghiêm trọng\".<turn|><turn|>\n\n*(Lưu ý: Tùy vào ngữ cảnh, bạn có thể thay \"báo cáo\" bằng \"thông tin\" và \"quá nhiệt\" bằng \"nóng quá mức\" để tự nhiên hơn).*<turn|><turn|>\n\n**Các phương án dịch khác:**\n*   *Cách 1 (Trang trọng):* Tuần trước, MET-I đã thông báo rằng Apple báo cáo thêm ế34 trường hợp quá nhiệt, vốn",
+      "cleaned": "Tuần trước, METI thông báo rằng Apple đã báo cáo thêm 34 sự cố quá nhiệt khác, những sự cố mà công ty gọi là \"không nghiêm trọng\".",
+      "parser_v2": "Tuần trước, METI thông báo rằng Apple đã báo cáo thêm 34 sự cố quá nhiệt khác, những sự cố mà công ty gọi là \"không nghiêm trọng\"."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Trong hệ thống vận tải năng động này, mọi người đều có sự kết nối và hỗ trợ cho một hệ thống giao thông dựa trên xe hơi cá nhân theo cách nào đó.<turn|><turn|>\n\n*(Lưu ý: Cụm từ \"somehow connected with\" có thể dịch linh hoạt tùy vào ngữ cảnh cụ thể của đoạn văn, nhưng \"có sự kết nối... theo cách nào đó\" là sát nghĩa nhất).*<turn|><turn|>\n\n**Một phương án dịch khác trôi chảy hơn:**\nTrong mạng lưới vận tải năng động hiện nay, mọi người đều đang kết nối và góp phần duy trì một hệ thống giao dịch dựa trên xe hơi riêng",
+      "cleaned": "Trong hệ thống vận tải năng động này, mọi người đều có sự kết nối và hỗ trợ cho một hệ thống giao thông dựa trên xe hơi cá nhân theo cách nào đó.",
+      "parser_v2": "Trong hệ thống vận tải năng động này, mọi người đều có sự kết nối và hỗ trợ cho một hệ thống giao thông dựa trên xe hơi cá nhân theo cách nào đó."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Дослідження показали, що жінки у два рази частіше страждають на розсіяний склероз, ніж чоловіки.<turn|><turn|>\n\n*(Note: \"MS\" is typically translated as \"розсіяний склероз\" in a medical context).*<turn|><turn|>thought\n<channel|>English: Research has found that females are two times more likely to have MS then males.\nTerms: Research = дослідженнях\nUkrainian: **Дослідження показали (або: У дослідженнях встановлено), що жінки у двічі частіше страждатимуть на розсіяний множинний склероз (РМС), ніж чоловіки.**<turn|><turn|>\n\n*(Alternative version depending on the desired tone):*\n**Дослідження ви",
+      "cleaned": "English: Research has found that females are two times more likely to have MS then males.",
+      "parser_v2": "Дослідження показали, що жінки у два рази частіше страждають на розсіяний склероз, ніж чоловіки."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti.<turn|><turn|>\n\n*(Not: Metindeki diğer cümlelerin çevirileri zaten sağladığınız metinde yer almaktadır. Eğer bu son cümleyi de dahil ederek tüm listeyi kontrol etmemi isterseniz yardımcı olabilirim.)*<turn|><turn|>\n\n**Alternatif Çeviri (Daha resmi bir üslup için):**\nJaponya Ekonomi ve Ticaret Bakanlığı (METİ), söz konusu cihazlarla bağlantılı 27 kazanın farkında olduğunu ifade etti.<turn|><turn|><eos><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad><pad>",
+      "cleaned": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti.",
+      "parser_v2": "Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduğunu belirtti."
+    },
+    {
+      "lang_name": "Turkish",
+      "raw": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir.<turn|><turn|>\n\n*(Alternatif olarak daha akıcı bir çeviri: Bu teoriler, insanların erginliğe ulaşırken içselleştirdıkları belirli ihtiyaç ve/veya arzulara sahip olduklarını göstermektedir.)*<turn|><turn|>\n\n**Not:** Metindeki \"Virtual Scaffolds\" ifadesi için iki farklı çeviri sunulmuş; eğitim teknolojileri bağlamında \"Sanal İskeleler\" (scaffolding tekniği) terimi teknik olarak daha yaygın kullanılırken, \"Sanal Destekler\" daha genel bir anlam taşımaktadır",
+      "cleaned": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir.",
+      "parser_v2": "Bu teoriler, insanların yetişkinliğe doğru olgunlaştıkça içselleştirdikleri belirli ihtiyaçlara ve/veya arzulara sahip olduklarını öne sürmektedir."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Остаточний рахунок був переможним одним балом — 21 до 20, що поклало край 15-річній серії перемог команди «All Blacks».<turn|><turn|>\n\n*(Примітка: У контексті спортивних звітів \"game winning streak\" зазвичай означає послідовність перемог у матчах. Якщо мається на увазі саме кількість ігор, перемога в яких була здобута поспіль, то переклад вище є найбільш точним).*<turn|><turn|>\n\n**Альтернативний варіант (якщо йдеться про серію перемог у матчех):**\nОстаточний результат — перемога з відривом у один бал, 21",
+      "cleaned": "Остаточний рахунок був переможним одним балом — 21 до 20, що поклало край 15-річній серії перемог команди «All Blacks».",
+      "parser_v2": "Остаточний рахунок був переможним одним балом — 21 до 20, що поклало край 15-річній серії перемог команди «All Blacks»."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã ghi nhận 27 vụ tai nạn liên quan đến các thiết bị này.<turn|><turn|>\n\n*(Lưu ý: Tùy vào ngữ cảnh của từ \"devices\", bạn có thể thay thế bằng \"thiết bị\" hoặc \"thiết bị điện tử\" nếu cần cụ thể hơn).*<turn|><turn|>\n\n---\n**Góp ý thêm cho các câu dịch trước của bạn để tự nhiên hơn:**\n\n1. **Câu 2:** *\"mọi người sẽ trở nên sáng tạo và khéo léo\"* hơi bị thoát ý quá so với gốc (*creativity and ingenuity can transpire*).\n   * Gợi ý: \"sự sáng tạo và tính kh",
+      "cleaned": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã ghi nhận 27 vụ tai nạn liên quan đến các thiết bị này.",
+      "parser_v2": "Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã ghi nhận 27 vụ tai nạn liên quan đến các thiết bị này."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "МС (розсіяний склероз) — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва.<turn|><turn|>\n\n*(Примітка: Оскільки абревіатура \"MS\" в англійському тексті зазвичай означає Multiple Sclerosis, у перекладі додано розшифровку «розсіяний скलेроз» для чіткості).*<turn|><turn|>\n\n**Важливо щодо останнього речення:** В англійському оригіналі вказано \"optic nerve\" (зоровий нерв). Зазвичай до складу центральної нервової системи відносять головний та спинний мозок",
+      "cleaned": "МС (розсіяний склероз) — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва.",
+      "parser_v2": "МС (розсіяний склероз) — це захворювання, яке вражає центральну нервову систему, що складається з головного мозку, спинного мозку та зорового нерва."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "У Сполучених Штатах Америки зафіксовано приблизно 400 001 випадок розсіяного склерозу (РС), що робить його провідним неврологічним захворюванням серед молодих та людей середнього віку.<turn|><turn|>\n\n*(Note: While the English text says \"400,00,0\" which is a typo for 400,100 or 400k, in Ukrainian translation it is standard to keep the numerical value as provided or adjust to \"близько 400 тисяч\" for better flow).*\n\n**Refined version:**\nУ Сполучених Сполучених Штатів Америки відомо приблизно 4 00",
+      "cleaned": "У Сполучених Штатах Америки зафіксовано приблизно 400 001 випадок розсіяного склерозу (РС), що робить його провідним неврологічним захворюванням серед молодих та людей середнього віку.",
+      "parser_v2": "У Сполучених Штатах Америки зафіксовано приблизно 400 001 випадок розсіяного склерозу (РС), що робить його провідним неврологічним захворюванням серед молодих та людей середнього віку."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ ở vùng nông thôn bằng ô tô để đến nơi làm việc và lướt qua những người khác, những người có điểm đến là nơi mà họ vừa mới rời đi.<turn|><turn|>\n\n*(Lưu ý: Câu này mô tả một sự giao thoa hoặc sự luân chuyển của dòng người trên các tuyến đường).*<turn|><turn|>\n\n---\n**Góp ý thêm cho các câu trước của bạn để tự nhiên hơn:**\n\n*   **Câu 2:** \"mọi người sẽ trở nên sáng tạo và khéo léo\" hơi bị dịch sát nghĩa từ \"transpire\". Bạn có thể dịch là: *\"sự sáng tạo và tính khéo léo có thể được phát huy/thể hiện",
+      "cleaned": "Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ ở vùng nông thôn bằng ô tô để đến nơi làm việc và lướt qua những người khác, những người có điểm đến là nơi mà họ vừa mới rời đi.",
+      "parser_v2": "Mỗi sáng, mọi người rời khỏi những thị trấn nhỏ ở vùng nông thôn bằng ô tô để đến nơi làm việc và lướt qua những người khác, những người có điểm đến là nơi mà họ vừa mới rời đi."
+    },
+    {
+      "lang_name": "Ukrainian",
+      "raw": "Південноафриканська команда перемогла «All Blacks» (Нова Зеландія) у матчі з регбі-юніон у межах турніру Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка.<turn|><turn|>\n\n*(Note: Depending on the desired style, \"Південноамериканська команда\" or \"Збірна Південної Африки\" could also be used for \"South Africa\" to sound more natural in a sports context).*<turn|><turn|>\n\n**Alternative version:**\nЗбірна Півдичної Африки перемогла команду «All Blacks» із Нової Зеландії у матчі з ірландського регбі-уніону в",
+      "cleaned": "Південноафриканська команда перемогла «All Blacks» (Нова Зеландія) у матчі з регбі-юніон у межах турніру Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка.",
+      "parser_v2": "Південноафриканська команда перемогла «All Blacks» (Нова Зеландія) у матчі з регбі-юніон у межах турніру Tri Nations на стадіоні Royal Bafokeng у Рустенбурзі, Південна Африка."
+    },
+    {
+      "lang_name": "Vietnamese",
+      "raw": "Khoa học hiện nay chỉ ra rằng nền kinh tế carbon rất lớn này đã làm xáo trộn sinh quyển khỏi một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua.<turn|><turn|>\n\n**Terms:**\nmassive = rất lớn<turn|><turn|>\n\n**Vietnamese:** Khoa học hiện nay cho thấy nền kinh tế carbon khổng lồ này đã làm biến đổi sinh quyển khỏi một trạng thái ổn định từng hỗ trợ sự tiến hoá của loài người trong suốt hai trăm triệu năm qua. \n\n*(Note: Depending on the desired tone, \"khổng lồ\" or \"rất lớn\" can be used for \"massive\". \"Biến đổi\" or \"làm xáo trộn\" can be used to reflect the",
+      "cleaned": "Khoa học hiện nay chỉ ra rằng nền kinh tế carbon rất lớn này đã làm xáo trộn sinh quyển khỏi một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua.",
+      "parser_v2": "Khoa học hiện nay chỉ ra rằng nền kinh tế carbon rất lớn này đã làm xáo trộn sinh quyển khỏi một trong những trạng thái ổn định vốn đã hỗ trợ sự tiến hóa của con người trong suốt hai triệu năm qua."
+    }
+  ]
+}

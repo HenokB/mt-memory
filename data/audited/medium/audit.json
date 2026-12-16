@@ -1,0 +1,123 @@
+{
+  "divemt": {
+    "tur": {
+      "pe_rows": 860,
+      "task_counts": {
+        "pe1": 430,
+        "pe2": 430
+      },
+      "unique_sources": 430,
+      "documents": 107,
+      "empty_triplets": 0,
+      "unchanged": 130,
+      "pilot_split": {
+        "memory": 584,
+        "shots": 5,
+        "evaluation": 166
+      }
+    },
+    "ukr": {
+      "pe_rows": 860,
+      "task_counts": {
+        "pe1": 430,
+        "pe2": 430
+      },
+      "unique_sources": 430,
+      "documents": 107,
+      "empty_triplets": 0,
+      "unchanged": 12,
+      "pilot_split": {
+        "memory": 584,
+        "shots": 5,
+        "evaluation": 166
+      }
+    },
+    "vie": {
+      "pe_rows": 860,
+      "task_counts": {
+        "pe2": 430,
+        "pe1": 430
+      },
+      "unique_sources": 430,
+      "documents": 107,
+      "empty_triplets": 0,
+      "unchanged": 8,
+      "pilot_split": {
+        "memory": 584,
+        "shots": 5,
+        "evaluation": 166
+      }
+    }
+  },
+  "mlqe": {
+    "et-en": {
+      "post_edit_language": "English",
+      "splits": [
+        {
+          "split": "train",
+          "counts": {
+            "src": 7000,
+            "mt": 7000,
+            "pe": 7000
+          },
+          "pe_sample": "The all-day long Auvere battle resulted in the Red Army being defeated ."
+        },
+        {
+          "split": "dev",
+          "counts": {
+            "src": 1000,
+            "mt": 1000,
+            "pe": 1000
+          },
+          "pe_sample": "Two soldiers were injured and brought to Tskhinvali hospital for treatment ."
+        },
+        {
+          "split": "test",
+          "counts": {
+            "src": 1000,
+            "mt": 1000,
+            "pe": 1000
+          },
+          "pe_sample": "Following the proclamation of the Republic of Portugal , the new currency , escudo , was adopted in 1911 , and it was divided into 100 centavos ."
+        }
+      ]
+    },
+    "ro-en": {
+      "post_edit_language": "English",
+      "splits": [
+        {
+          "split": "train",
+          "counts": {
+            "src": 7000,
+            "mt": 7000,
+            "pe": 7000
+          },
+          "pe_sample": "Only 200 metres later , we arrive at the Foișorul Bătrânei , covered with young rind , from where we can admire the view ."
+        },
+        {
+          "split": "dev",
+          "counts": {
+            "src": 1000,
+            "mt": 1000,
+            "pe": 1000
+          },
+          "pe_sample": "On 17 June , Pétain declared it \" With a heavy heart , I say today that we must stop our fight \" ."
+        },
+        {
+          "split": "test",
+          "counts": {
+            "src": 1000,
+            "mt": 1000,
+            "pe": 1000
+          },
+          "pe_sample": "Games provide new challenges for AI in the area of game theory ."
+        }
+      ]
+    }
+  },
+  "qt21": "Not downloaded: landing page accessible by HTTP, download endpoint/terms unresolved.",
+  "czech": "Downloaded test21 and goldlabels archives inspected: no .pe file. Not converted to triplets.",
+  "raw_sha256": {
+    "divemt/main.tsv": "d54867ff860c36a24649266b54d7638a7d503d74ce98a71627af180d92b2f8d9"
+  }
+}

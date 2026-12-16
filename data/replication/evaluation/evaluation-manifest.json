@@ -1,0 +1,42 @@
+{
+  "upstream_commit": "2a00bc65",
+  "conditions": [
+    "A_clean",
+    "B_gated",
+    "C_terms_gemma31b",
+    "HCM_gemma31b"
+  ],
+  "translator": "Qwen/Qwen3.5-4B-Base",
+  "translator_revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "embedding_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "memory_records": 1752,
+  "evaluation_records": 498,
+  "pilot_records": 18,
+  "adaptations": [
+    "Audited DivEMT document-disjoint splits replace original languages/data.",
+    "Fixed five DivEMT exemplar pairs replace FLORES-dev shots; no exemplar term annotations.",
+    "A_clean is the five-shot baseline specified by slide 8; not the newer eight-shot upstream baseline.",
+    "Standard PyTorch kernels; no extra statistical term bank."
+  ],
+  "files": {
+    "bcu_gemma31b.jsonl": "7019449b44bc22e2d3519b09fff479ca03cdf1e5f1ea0d52ab8161c46189f151",
+    "eval_amh.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval_wiki_flores.jsonl": "3443d549c4535fde60caf22d81763bf84bb61c26d3660979c658199feb6b47e1",
+    "memories_amh.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "memories_wiki.jsonl": "3e6d99cf3d4bf3d6806190494e0b162e8a0f67a261745107f6efd864148c616a",
+    "pilot_eval.jsonl": "ede7c18846d3ca280fd756fd19f84c614ecc1b0c45738fcb1270d4f4d601263d",
+    "sentence_units.jsonl": "e79a1041f260e80154ebe5b8253c2f53c70de9953049ecf12f6613e36b7ca079",
+    "shots_5.json": "e67a7b35ca49cf5e7b69dd23eac2e08c8cef91d439a0c91550631ba392c77760"
+  },
+  "remote_file_sha256": {
+    "bcu_gemma31b.jsonl": "2f579c19f683e2f2ced8e50deff1349b8412e4416b8b2b961c7dcfac9b6c815c",
+    "eval_amh.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "eval_wiki_flores.jsonl": "0f310208269369508c9619c7584807b502f340b4fa62f7671cabbbca84506f7f",
+    "memories_amh.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "memories_wiki.jsonl": "e2f8f555a1d66419fede8c1623ba1cabbb6a61011a665ea04d6e175ecc58799a",
+    "pilot_eval.jsonl": "60756b5557b3c6beb1055ff47ad7e1c0bb19b37184d41230957046d238561cf0",
+    "sentence_units.jsonl": "57fdc689c4b6e0f2b43ee77e265dc1209094527f8fb66cef2cc8ec623a9cf7bf",
+    "shots_5.json": "e67a7b35ca49cf5e7b69dd23eac2e08c8cef91d439a0c91550631ba392c77760"
+  },
+  "hash_note": "Local Windows text files use CRLF; remote files use LF; JSON content unchanged."
+}
