@@ -128,3 +128,20 @@ Audited inputs, provenance, term banks, predictions, metrics, raw Gemma-12B trac
 and figures are included. Large source archives, model weights, packages, transfer
 chunks and local operational status notes are excluded. Data licences and
 original contributor attribution are preserved in `THIRD_PARTY_NOTICES.md`.
+
+
+## Additional AfriqueQwen checkpoints (planned)
+
+`planned-models.json` records exact Hugging Face revisions verified on 2026-12-17.
+The adapter registers `afriqwen9b_base` and `afriqwen9b_it_v1` for the 9B
+50Langs pretrained/Instruct-v1 pair. It also registers `afriqwen4b_20lang_base`
+and `afriqwen4b_20lang_it_v1` for the separate non-50Langs 4B repositories.
+Existing 4B results used the **50Langs** pair; none of these additions has been
+downloaded or evaluated. The non-50Langs Instruct-v1 repository currently has a
+model card headed v2; inspect the pinned metadata before interpreting its version.
+
+Download the pinned revisions into the specified local names under `MODELS_DIR`
+before running. Use fresh output directories, preserve raw traces, and address
+the controlled-decoding requirements in `REVIEW.md` before claiming memory gains.
+The checked-in 36-run audit and plots describe completed runs only; planned
+checkpoints are not included in those results.

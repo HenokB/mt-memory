@@ -74,6 +74,11 @@ def prepare(out):
     print(json.dumps(manifest, indent=2))
 
 
+def read_planned_models():
+    path = Path(__file__).parent / 'planned-models.json'
+    return json.loads(path.read_text(encoding='utf-8'))['models']
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('stage', choices=['prepare', 'retrieve', 'generate', 'audit-prompts'])
@@ -116,7 +121,8 @@ def main():
                 input_hashes[name] = hashlib.sha256(content).hexdigest()
         code_hashes = {str(path.relative_to(ROOT)): hashlib.sha256(path.read_text(encoding='utf-8').encode()).hexdigest()
                       for path in [Path(__file__), Path(__file__).parent/'translation_output.py',
-                                   Path(__file__).parent/'upstream/hcm_run.py']}
+                                   Path(__file__).parent/'upstream/hcm_run.py',
+                                   Path(__file__).parent/'planned-models.json']}
         protocol = dict(translator=args.translator, split=args.split, parser=args.parser,
                         batch_size=args.batch_size, input_hashes=input_hashes, code_hashes=code_hashes,
                         models_dir=str(Path(os.environ.get('MODELS_DIR', '/scratch/henok24/models')).resolve()),
@@ -126,6 +132,12 @@ def main():
         protect_outputs((args.output_root or ROOT/'outputs/replication-medium').resolve(),
                         args.translator, args.split, args.conditions, protocol, args.resume)
     mod = importlib.import_module('hcm_run')
+    # Additional checkpoints remain separate from the frozen upstream registry.
+    planned = read_planned_models()
+    for model in planned:
+        mod.TRANSLATOR_PATHS[model['translator']] = mod.MODELS_DIR / model['local_name']
+        if model['instruct']:
+            mod.INSTRUCT_TRANSLATORS.add(model['translator'])
     mod.HCM_DIR = mod.MEM_DIR = args.data
     mod.LANG_META.update(prep.LANG_META)
     mod.OUT_ROOT = ROOT / 'outputs/replication-medium'

@@ -1,0 +1,42 @@
+{
+  "verified_on": "2026-12-17",
+  "models": [
+    {
+      "translator": "afriqwen4b_20lang_base",
+      "repo_id": "McGill-NLP/AfriqueQwen3.5-4B",
+      "revision": "598925a6c8deb9bfc121de1a22419c8e3b6a4d40",
+      "local_name": "AfriqueQwen3.5-4B",
+      "instruct": false,
+      "status": "planned; not downloaded or evaluated"
+    },
+    {
+      "translator": "afriqwen4b_20lang_it_v1",
+      "repo_id": "McGill-NLP/AfriqueQwen3.5-4B-Instruct-v1",
+      "revision": "d9c3c6a67ea313f41cc7b242ab732d8b1bbdeab7",
+      "local_name": "AfriqueQwen3.5-4B-Instruct-v1",
+      "instruct": true,
+      "status": "planned; not downloaded or evaluated"
+    },
+    {
+      "translator": "afriqwen9b_base",
+      "repo_id": "McGill-NLP/AfriqueQwen3.5-9B-50Langs",
+      "revision": "4358dcbc062421751174279da1efe9f88f85e1d5",
+      "local_name": "AfriqueQwen3.5-9B-50Langs",
+      "instruct": false,
+      "status": "planned; not downloaded or evaluated"
+    },
+    {
+      "translator": "afriqwen9b_it_v1",
+      "repo_id": "McGill-NLP/AfriqueQwen3.5-9B-50Langs-Instruct-v1",
+      "revision": "693f12e444a30971ca53889128d7bade9491ecb3",
+      "local_name": "AfriqueQwen3.5-9B-50Langs-Instruct-v1",
+      "instruct": true,
+      "status": "planned; not downloaded or evaluated"
+    }
+  ],
+  "notes": [
+    "Existing afriqwen4b_base/afriqwen4b_it results use the 50Langs pair and are unchanged.",
+    "Non-50Langs 4B Instruct-v1 repository currently has a model card headed v2; preserve the revision and review metadata before running.",
+    "Registering a model does not resolve the decoding/batching controls documented in REVIEW.md."
+  ]
+}
