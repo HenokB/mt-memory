@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 .plot-deps/
+.audit-deps/
 outputs/*
 !outputs/replication-medium/
 !outputs/diagnostics/
@@ -35,3 +36,8 @@ logs/
 data/hcm/raw_bcu_*.jsonl
 data/hcm/compile_inputs.jsonl
 data/postedits/
+
+# Local operational notes, not experiment inputs or results.
+data/replication/**/slurm-job.json
+data/replication/pilot/download-plan.json
+data/replication/evaluation/extension-status.json

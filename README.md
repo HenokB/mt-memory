@@ -1,5 +1,7 @@
 # mt-memory, MRL comp 599
 
+For the Turkish/Ukrainian/Vietnamese extension, start with [replication instructions](replication/README.md) and the [review findings](replication/REVIEW.md). The original-project setup below is retained for its African-language experiments.
+
 Inference-time **memory-based MT adaptation** for low-resource (and expandable) languages.
 Reuse human post-edits as **sentence memory** + verified **term memory** no CPT/SFT.
 
@@ -82,7 +84,7 @@ Then extend `LANG_META` / rebuild retrieval + BCU terms with `hcm_prep.py`, `hcm
 
 Victor Akinode extended the presentation experiments to three medium-resource
 languages using audited DivEMT human post-edits. Six model variants and six
-conditions are complete, with17,928 predictions and108 language-level metric rows.
+conditions are complete, with 17,928 predictions and 108 language-level metric rows.
 
 - [All model charts (18-page PDF)](deliverables/results-deck-style/all-model-results.pdf)
 - [All metric scores (CSV)](data/replication/evaluation/all-model-metrics.csv)

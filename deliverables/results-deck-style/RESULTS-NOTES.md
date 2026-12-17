@@ -11,3 +11,5 @@ Gemma-4-12B Instruct is explicitly labelled parser v2: raw generation revealed a
 Original deck unchanged. Chart footer notes were removed at user request; methods remain documented here and in replication/README.md, manifests and scripts. Charts compare four conditions against a labelled five-shot baseline, and show zero/five/eight-shot controls separately. No missing result is shown as zero. Negative score changes remain visible.
 
 Main conclusion: memory gains are mixed across languages and models, and do not consistently exceed the eight-shot control. A strong no-memory Gemma-31B baseline often leaves limited benefit from retrieved memory. Do not interpret score differences as statistically significant.
+
+Review update: see replication/REVIEW.md and release-audit.json. Qwen Base zero-shot has a high empty-output rate and is treated as a protocol diagnostic. Predictions can differ between identical-prompt no-term controls; condition-specific batching and decoding budgets have not been isolated. Small score changes are not clean causal term-effect estimates. Complete historical environment locks and full prompt/token traces were not captured for all models.

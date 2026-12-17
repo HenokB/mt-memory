@@ -1,0 +1,73 @@
+{
+  "structural_validation": "passed",
+  "lexical_scores_recomputed": true,
+  "runs": 36,
+  "predictions": 17928,
+  "metric_cells": 108,
+  "split_counts": {
+    "tur": {
+      "memory": 584,
+      "shots": 5,
+      "evaluation": 166
+    },
+    "ukr": {
+      "memory": 584,
+      "shots": 5,
+      "evaluation": 166
+    },
+    "vie": {
+      "memory": 584,
+      "shots": 5,
+      "evaluation": 166
+    }
+  },
+  "raw_term_occurrences": 7320,
+  "deduplicated_terms": 5961,
+  "zero_shot_empty_counts": {
+    "afriqwen4b_base__A_zero": 0,
+    "afriqwen4b_it__A_zero": 0,
+    "gemma31b_base__A_zero": 4,
+    "qwen4b_base__A_zero": 378,
+    "qwen4b_it__A_zero": 0,
+    "gemma12b_it__A_zero": 0
+  },
+  "no_term_prompt_diagnostics": [
+    {
+      "model": "qwen4b_base",
+      "variant": "original-upstream-cleaner",
+      "no_term_rows": 360,
+      "different_predictions": 46
+    },
+    {
+      "model": "qwen4b_it",
+      "variant": "original-upstream-cleaner",
+      "no_term_rows": 360,
+      "different_predictions": 45
+    },
+    {
+      "model": "afriqwen4b_base",
+      "variant": "original-upstream-cleaner",
+      "no_term_rows": 360,
+      "different_predictions": 59
+    },
+    {
+      "model": "afriqwen4b_it",
+      "variant": "original-upstream-cleaner",
+      "no_term_rows": 360,
+      "different_predictions": 76
+    },
+    {
+      "model": "gemma31b_base",
+      "variant": "original-upstream-cleaner",
+      "no_term_rows": 360,
+      "different_predictions": 36
+    },
+    {
+      "model": "gemma12b_it",
+      "variant": "gemma-parser-v2",
+      "no_term_rows": 360,
+      "different_predictions": 34
+    }
+  ],
+  "scope": "Structural validation does not certify semantic correctness, causal gains, or protocol equivalence."
+}

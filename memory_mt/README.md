@@ -1,6 +1,10 @@
-# Memory MT: slide-aligned pipeline
+# Legacy memory prototype
 
-The December presentation is the specification for `memory_mt/`. The original
+This prototype was not used for the reported DivEMT experiments. Use
+`replication/README.md` and `replication/audit_release.py` for the completed runs.
+The instructions below describe the earlier exploratory implementation.
+
+The December presentation informed this prototype. The original
 `code/` experiments remain available for reproducing the earlier rule-based setup.
 This implementation is a new pipeline, not a reproduction of the deck's numbers.
 

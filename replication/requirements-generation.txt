@@ -1,0 +1,7 @@
+# Recorded generator versions; not a complete historical environment lock.
+torch==2.15.0
+transformers==5.27.1
+accelerate==1.16.0
+sacrebleu==2.6.0
+numpy>=1.26,<3
+sentencepiece>=0.2,<0.3

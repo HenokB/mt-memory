@@ -2,7 +2,7 @@
 #SBATCH --job-name=term-compiler
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=4
-#SBATCH --mem=96G
+#SBATCH --mem=32G
 #SBATCH --time=01:00:00
 #SBATCH --output=term-compiler-%j.log
 set -euo pipefail

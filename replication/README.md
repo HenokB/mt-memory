@@ -1,106 +1,130 @@
-# Exact upstream term compiler adaptation
+# Medium-resource MT experiment extension
 
-Upstream files are preserved from GitHub commit 2a00bc65. `compile_medium.py`
-replaces only data selection with the three audited DivEMT memory splits.
-SYSTEM_PROMPT, user prompt, token limits, greedy decoding, BF16, packing (3 segments),
-default batch size 16, parser, validation and aggregation execute from upstream.
-No target stopword lists are invented: upstream uses an empty set for new languages.
-The input contains LANG Turkish/Ukrainian/Vietnamese rather than the original languages.
+Experiment extension by Victor Akinode, using the implementation in HenokB/mt-memory
+commit `2a00bc65620d87158eddd715b2a444d940042e74`.
 
-Prepare a six-record pilot, without loading a model:
+Start with [the review and limitations](REVIEW.md). The outputs are exploratory
+results; the zero-shot output failures and identical-prompt control differences
+require follow-up before strong causal or capability claims.
 
-```bash
-python replication/compile_medium.py --output data/replication/pilot --limit-per-language 2 --prepare-only
-```
-
-After arranging cluster access, model access, an environment with the upstream
-requirements and a local Gemma-4-31B-it checkpoint:
+## Inspect the released results without downloading models
 
 ```bash
-export MODELS_DIR=/absolute/models
-python replication/compile_medium.py --output data/replication/pilot --compiler gemma31b
+python replication/audit_release.py
+python -m unittest discover -s tests -v
 ```
 
-Use cluster/compile-medium.sh inside a suitable allocation. The script does not
-choose an account, partition or GPU type. Ensure GPU VRAM comfortably exceeds 62 GB;
-96 GB in the script is CPU RAM, not VRAM. Batch size 16 matches the code default,
-not a verified historical launch command; pilot memory use must be checked.
+The auditor uses the Python standard library. To independently recompute chrF++
+and BLEU, install SacreBLEU 2.6.0 and add `--recompute-lexical`.
+It checks saved COMET-22/GlotLID sidecars and hashes, rather than rerunning those models.
 
-For full extraction prepare a NEW directory with no limit. Never reuse pilot cache.
-Only memory records are used, not evaluation or fixed exemplars.
-
-Original compiler limitations retained for replication: it saves accepted pairs but
-not complete raw generations; zero-pair segments are not recorded as completed;
-resuming may retry them. Substring validation cannot prove correct translation
-alignment. English/target deduplication retains supporting segment IDs.
-The completed full extraction produced 7,320 accepted occurrences and 5,961 deduplicated pairs.
-
-
-## Medium-language translation evaluation
-
-`evaluate_medium.py` reuses pinned upstream HCM sentence-unit preparation,
-Qwen embedding/BM25/character/length retrieval, prompt construction, term gating
-and decoding. It does not use the earlier RRF implementation in memory_mt.
-
-The main comparison is A_clean, B_gated, C_terms_gemma31b, HCM_gemma31b,
-matching slide 8's five-shot/four-condition setup. The upstream newer eight-shot
-baseline is not substituted. Data adaptation: five audited DivEMT exemplar pairs
-per language replace FLORES-dev exemplars. Those exemplars have no term annotations.
-This is a new-language replication of the method, not reproduction of the original
-presentation scores. Qwen3.5-4B-Base and Qwen3-Embedding-0.6B revisions are pinned
-in data/replication/evaluation/evaluation-manifest.json.
-
-Preparation checks ID, document and normalized English-source disjointness across
-memory, exemplars and evaluation. Full evaluation has 498 reference rows (166 per
-language), including paired human edits of some sources; these are not 498 unique
-English sentences. Pilot selects six distinct sources per language (18 items,
-72 translations across four conditions). It checks operation, not statistical gains.
-
-Run prepare, retrieve, audit-prompts, then generate --split pilot. Generation uses
-batch size 8 for the translation pilot (term compilation used 16); upstream prompt
-and decoding controls are preserved. Full evaluation must wait for pilot inspection.
-
-Metrics: SSA-COMET is excluded for this language extension.
-Use chrF++, COMET-22 (Unbabel/wmt22-comet-da), BLEU and GlotLID. The COMET-22
-model card explicitly lists Turkish, Ukrainian and Vietnamese:
-https://huggingface.co/Unbabel/wmt22-comet-da. Pinned checkpoint revision
-2760a223ac957f30acfb18c8aa649b01cf1d75f2; GlotLID revision
-4f3ae7047429cd39a273cd98a64e96b26a3402d7. score_medium.py includes all
-predictions and does not change translations. It uses a separate metrics
-environment to avoid changing the generation runtime. No MQM/gold-span adoption
-scores are fabricated: this extension has no independently annotated error spans.
-
-This DivEMT extension tests held-out documents within the dataset. It does not by itself establish the cross-source transfer claim in RQ2; no new out-of-domain evaluation is silently added.
-
-Extended conditions are A_zero, A_clean, A_flores8, B_gated,
-C_terms_gemma31b, HCM_gemma31b. Eight-shot means the same five fixed
-DivEMT exemplars plus three retrieved reference-only FLORES-dev pairs.
-The pool excludes normalized English-source overlap with all audited splits.
-Zero-shot removes all exemplars while preserving the upstream translation
-instruction and decoding. Additional models and revisions are in model-extension.json.
-The completed first experiment remains unchanged. Per-model pilot checks precede
-full evaluation. Model differences must not be mistaken for proven improvements.
-
-
-## Completed results
-
-Experiment extension by Victor Akinode. Six model variants, six conditions and
-three languages are complete: 17,928 predictions and 108 metric cells.
-
-- [Charts](../deliverables/results-deck-style/all-model-results.pdf)
-- [Scores](../data/replication/evaluation/all-model-metrics.csv)
+- [All charts (18-page PDF)](../deliverables/results-deck-style/all-model-results.pdf)
+- [All metrics (CSV)](../data/replication/evaluation/all-model-metrics.csv)
+- [Audit evidence](../deliverables/results-deck-style/release-audit.json)
 - [Methods and limitations](../deliverables/results-deck-style/RESULTS-NOTES.md)
 - [Audited splits](../data/audited/medium/)
-- [Term bank](../data/replication/full/bcu_gemma31b.jsonl)
-- [Original-parser predictions](../outputs/replication-medium/full/)
+- [Deduplicated term bank](../data/replication/full/bcu_gemma31b.jsonl)
+- [Original-cleaner predictions](../outputs/replication-medium/full/)
 - [Gemma-12B parser-v2 predictions and raw traces](../outputs/diagnostics/gemma12b-parser-v2/)
 
-Gemma-12B uses a separately labelled output parser; the other models use the
-pinned upstream cleaner. No prediction is rewritten or removed during scoring.
-The older `memory_mt` pipeline is preserved for reference and is documented in
-[memory_mt/README.md](../memory_mt/README.md); reported results use `replication/`.
+## What was run
 
-Large external datasets, checkpoints, Python packages and transfer chunks are
-excluded. The checked-in audited splits and source provenance are sufficient
-to reproduce the reported experiment inputs. FLORES-dev retrieval pools and
-prepared evaluation inputs are included under `data/replication/evaluation`.
+Languages: Turkish, Ukrainian and Vietnamese. Per language: 584 memory records,
+five fixed exemplars and 166 evaluation rows, representing 83 distinct evaluation
+sources with two human post-edit references. Splits are disjoint by document,
+record ID and normalized source. The full extension has 17,928 predictions and
+108 metric cells across six model variants and six conditions.
+
+| Condition | Prompt additions |
+|---|---|
+| A_zero | No exemplars or retrieved memory; protocol diagnostic for Qwen Base |
+| A_clean | Five fixed DivEMT exemplar pairs |
+| A_flores8 | Same five plus three retrieved FLORES-dev reference pairs |
+| B_gated | Five fixed pairs plus up to three gated sentence-memory pairs |
+| C_terms_gemma31b | Five fixed pairs plus matched, gated extracted terms |
+| HCM_gemma31b | Five fixed pairs plus sentence memory and extracted terms |
+
+The prepared FLORES-dev pool excludes source overlap with all DivEMT splits.
+The five fixed exemplars replace the original experiment's FLORES-dev exemplars.
+This is a language/data extension of the method, not reproduction of the original scores.
+
+`replication/upstream` preserves the original compiler, hybrid retrieval formula,
+term gating, prompts and decoding. The earlier RRF implementation in `memory_mt`
+was not used for these results. Gemma-4-31B-it compiled the terms using the original
+prompt, BF16, greedy decoding, three segments per prompt and batch size 16.
+The full bank contains 7,320 accepted occurrences and 5,961 deduplicated pairs.
+Substring validation establishes occurrence, not semantic correctness.
+
+Translation used batch size 8, BF16, greedy decoding and the upstream output
+controls. Standard PyTorch kernels (`use_kernels=False`) avoided offline kernel
+downloads. Model identities/revisions are in `data/replication/evaluation/model-extension.json`.
+Gemma-12B Instruct uses a separately labelled parser-v2 output-format adapter.
+Its original pilot is preserved; parser v2 never rewrites translations or fixes numbers.
+
+Metrics: chrF++, COMET-22 (`Unbabel/wmt22-comet-da`), BLEU and GlotLID.
+SSA-COMET is excluded for these languages. All predictions, including empty or
+wrong-language outputs, remain in the scores. No independent error-span adoption
+metric, significance test or causal resource-level comparison is claimed.
+
+## Environments
+
+Use Python 3.12 and separate environments for generation and metrics:
+
+```bash
+python3.12 -m venv .venv-generation
+.venv-generation/bin/python -m pip install -r replication/requirements-generation.txt
+python3.12 -m venv .venv-metrics
+.venv-metrics/bin/python -m pip install -r replication/requirements-metrics.txt
+```
+
+The files pin recorded generator versions and constrain metrics dependencies.
+They are not a complete historical environment lock. Use a CUDA-enabled PyTorch
+build compatible with the cluster. The recorded allocation was an 80-GB A100,
+32 GB host RAM and four CPUs. Compute and login-node Python versions differed;
+use a portable Python 3.12 executable with matching site-packages when needed.
+
+Set `MODELS_DIR` to local checkpoint directories named as in the model manifest.
+Download the specified revisions; weights are not committed. COMET-22 requires
+`wmt22-comet-da/checkpoints/model.ckpt`, its `hparams.yaml`, local `xlm-roberta-large`
+encoder files and `glotlid/model.bin`. The score script records their configured
+revisions; the release audit does not independently verify checkpoint weights.
+
+## Rerun in a fresh directory
+
+Run model work inside a GPU allocation. Keep the checked-in output snapshots for
+comparison. This example reuses the prepared data and rebuilds retrieval caches:
+
+```bash
+cp -R data/replication/evaluation data/replication/repeat-01
+export MODELS_DIR=/path/to/models
+.venv-generation/bin/python replication/evaluate_medium.py retrieve --data data/replication/repeat-01
+.venv-generation/bin/python replication/retrieve_eightshot.py --data data/replication/repeat-01
+.venv-generation/bin/python replication/evaluate_medium.py generate --data data/replication/repeat-01 --translator qwen4b_base --split pilot --output-root outputs/repeats/repeat-01 --conditions A_zero A_clean A_flores8 B_gated C_terms_gemma31b HCM_gemma31b
+.venv-metrics/bin/python replication/score_medium.py --split pilot --output-root outputs/repeats/repeat-01
+```
+
+For Gemma-12B, use `--translator gemma12b_it --parser gemma-v2` and a separate
+output root such as `outputs/diagnostics/repeat-gemma12-v2`. Inspect the pilot
+before using `--split full`. New runs have per-condition protocol manifests;
+`--resume` accepts only matching manifests. Historical outputs cannot be silently
+resumed because that metadata was not captured at the time.
+
+To rebuild splits from the original DivEMT TSV, run
+`python scripts/audit_medium.py --input /path/to/main.tsv --output /fresh/split/directory`.
+The checked-in audited inputs can also be validated directly without the raw TSV.
+To prepare new evaluation files, use `evaluate_medium.py prepare --data /fresh/data/directory`.
+To rebuild the score table from the saved sidecars, run `python replication/summarize_results.py`.
+To render charts, install Matplotlib and run `python replication/plot_results.py --all`.
+
+For fresh term extraction, prepare a new directory with `compile_medium.py
+--output /fresh/terms --prepare-only` and then run it with `--compiler gemma31b`.
+Use `--limit-per-language 2` only for an extraction pilot. The original compiler
+saves accepted pairs, not complete raw generations, and does not log zero-pair
+completion. Only the memory split is compiled.
+
+## Repository scope
+
+Audited inputs, provenance, term banks, predictions, metrics, raw Gemma-12B traces
+and figures are included. Large source archives, model weights, packages, transfer
+chunks and local operational status notes are excluded. Data licences and
+original contributor attribution are preserved in `THIRD_PARTY_NOTICES.md`.

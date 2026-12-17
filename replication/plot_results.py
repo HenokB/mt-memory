@@ -100,7 +100,8 @@ def main():
         fig.suptitle(title,fontsize=25,fontweight='bold',y=.96)
         fig.text(.5,.885,'No-memory controls: zero, five and eight shots',ha='center',fontsize=17)
         for ax,(name,key) in zip(axes,[('chrF++','chrf_plus_plus'),('COMET-22','comet22')]):
-            for j,(c,label,color) in enumerate(zip(['A_zero','A_clean','A_flores8'],['Zero-shot','Five-shot','Eight-shot'],['#757575','#BDBDBD','#9467BD'])):
+            zero_label = 'Zero-shot (diagnostic)' if TRANSLATOR=='qwen4b_base' else 'Zero-shot'
+            for j,(c,label,color) in enumerate(zip(['A_zero','A_clean','A_flores8'],[zero_label,'Five-shot','Eight-shot'],['#757575','#BDBDBD','#9467BD'])):
                 values=[controls[c,l][key] for l in LANGS]
                 bars=ax.bar(np.arange(3)+(j-1)*.25,values,width=.24,color=color,label=label,zorder=3)
                 ax.bar_label(bars,labels=[f'{v:.3f}' if key=='comet22' else f'{v:.2f}' for v in values],fontsize=10,padding=4)

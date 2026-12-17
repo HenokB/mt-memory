@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import importlib
 import json
+import os
 from pathlib import Path
 import shutil
 import sys
@@ -28,6 +29,8 @@ def write(path, rows):
 
 
 def prepare(out):
+    if (out/'evaluation-manifest.json').exists():
+        raise ValueError('Prepared snapshot already exists. Choose a new --data directory, or validate it with replication/audit_release.py.')
     out.mkdir(parents=True, exist_ok=True)
     bank, queries, shots, pilot = [], [], {}, []
     for lang in LANGS:
@@ -82,6 +85,7 @@ def main():
     p.add_argument('--output-root', type=Path)
     p.add_argument('--raw-trace', action='store_true')
     p.add_argument('--parser', choices=['original', 'gemma-v2'], default='original')
+    p.add_argument('--resume', action='store_true', help='Resume only with an identical run-protocol.json')
     args = p.parse_args()
     args.data = args.data.resolve()
     if args.stage == 'prepare':
@@ -97,6 +101,30 @@ def main():
         mod.AutoModel = SimpleNamespace(from_pretrained=lambda *a, **kw: original(*a, **dict(kw, use_kernels=False)))
         mod.main()
         return
+    if args.stage == 'generate':
+        from run_guard import protect_outputs
+        from importlib.metadata import version
+        input_hashes = {}
+        for name in ['shots_5.json', 'sentence_units.jsonl', 'sentence_candidates.jsonl',
+                     'query_uniq_sources.json', 'query_plain_emb.npy', 'unit_emb.npy',
+                     'bcu_gemma31b.jsonl', 'flores_dev_units.jsonl', 'flores_sentence_candidates.jsonl',
+                     'pilot_eval.jsonl', 'eval_wiki_flores.jsonl', 'eval_amh.jsonl',
+                     'evaluation-manifest.json', 'model-extension.json', 'eightshot-manifest.json']:
+            path = args.data/name
+            if path.exists():
+                content = path.read_bytes() if path.suffix == '.npy' else path.read_text(encoding='utf-8').encode()
+                input_hashes[name] = hashlib.sha256(content).hexdigest()
+        code_hashes = {str(path.relative_to(ROOT)): hashlib.sha256(path.read_text(encoding='utf-8').encode()).hexdigest()
+                      for path in [Path(__file__), Path(__file__).parent/'translation_output.py',
+                                   Path(__file__).parent/'upstream/hcm_run.py']}
+        protocol = dict(translator=args.translator, split=args.split, parser=args.parser,
+                        batch_size=args.batch_size, input_hashes=input_hashes, code_hashes=code_hashes,
+                        models_dir=str(Path(os.environ.get('MODELS_DIR', '/scratch/henok24/models')).resolve()),
+                        torch=version('torch'), transformers=version('transformers'),
+                        tau_sent=.415, tau_context=.52, precision='bfloat16', do_sample=False,
+                        provenance_scope='Prospective guard; does not reconstruct historical model or runtime verification.')
+        protect_outputs((args.output_root or ROOT/'outputs/replication-medium').resolve(),
+                        args.translator, args.split, args.conditions, protocol, args.resume)
     mod = importlib.import_module('hcm_run')
     mod.HCM_DIR = mod.MEM_DIR = args.data
     mod.LANG_META.update(prep.LANG_META)
