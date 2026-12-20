@@ -34,7 +34,7 @@ def main():
     OUT=ROOT/'deliverables/results-deck-style'
     if TRANSLATOR!='qwen4b_base':OUT=OUT/TRANSLATOR
     OUT.mkdir(parents=True,exist_ok=True)
-    title=MODEL_NAMES[TRANSLATOR]+' — DivEMT (3 languages)'
+    title=MODEL_NAMES[TRANSLATOR]+' on DivEMT (3 languages)'
     source_root=ROOT/'outputs/replication-medium/full'
     run_prefix=TRANSLATOR
     if TRANSLATOR=='gemma12b_it_parser_v2':
@@ -98,7 +98,7 @@ def main():
     if len(controls)==9:
         fig,axes=plt.subplots(1,2,figsize=(16,8.5))
         fig.suptitle(title,fontsize=25,fontweight='bold',y=.96)
-        fig.text(.5,.885,'No-memory controls: zero, five and eight shots',ha='center',fontsize=17)
+        fig.text(.5,.885,'No-memory controls with zero, five and eight shots',ha='center',fontsize=17)
         for ax,(name,key) in zip(axes,[('chrF++','chrf_plus_plus'),('COMET-22','comet22')]):
             zero_label = 'Zero-shot (diagnostic)' if TRANSLATOR=='qwen4b_base' else 'Zero-shot'
             for j,(c,label,color) in enumerate(zip(['A_zero','A_clean','A_flores8'],[zero_label,'Five-shot','Eight-shot'],['#757575','#BDBDBD','#9467BD'])):
