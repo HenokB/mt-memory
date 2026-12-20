@@ -66,6 +66,17 @@ SSA-COMET is excluded for these languages. All predictions, including empty or
 wrong-language outputs, remain in the scores. No independent error-span adoption
 metric, significance test or causal resource-level comparison is claimed.
 
+## Controlled rerun
+
+The four 4B models were rerun at batch size 1, because identical prompts gave
+different outputs at batch size 8. Results are in `outputs/controlled-repeat/`.
+
+```bash
+sbatch cluster/controlled-repeat.sh        # set the variables listed in the script
+python replication/check_invariance.py --root outputs/controlled-repeat
+python replication/bootstrap.py
+```
+
 ## Environments
 
 Use Python 3.12 and separate environments for generation and metrics:
