@@ -42,3 +42,4 @@ data/postedits/
 data/replication/**/slurm-job.json
 data/replication/pilot/download-plan.json
 data/replication/evaluation/extension-status.json
+!outputs/dedup-memory/
