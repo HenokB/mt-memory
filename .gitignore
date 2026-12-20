@@ -6,6 +6,7 @@ __pycache__/
 outputs/*
 !outputs/replication-medium/
 !outputs/diagnostics/
+!outputs/controlled-repeat/
 outputs/diagnostics/*
 !outputs/diagnostics/gemma12b-parser-v2/
 data/*
