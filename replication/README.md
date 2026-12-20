@@ -75,6 +75,7 @@ different outputs at batch size 8. Results are in `outputs/controlled-repeat/`.
 sbatch cluster/controlled-repeat.sh        # set the variables listed in the script
 python replication/check_invariance.py --root outputs/controlled-repeat
 python replication/bootstrap.py
+python replication/plot_controlled.py    # charts in deliverables/controlled-charts/
 ```
 
 ## Environments

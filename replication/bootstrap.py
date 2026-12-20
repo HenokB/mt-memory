@@ -18,7 +18,8 @@ RUNS = {
 }
 PAIRS = [('sent', 'B_gated', 'A_clean'), ('terms', 'C_terms_gemma31b', 'A_clean'),
          ('both', 'HCM_gemma31b', 'A_clean'), ('flores8', 'A_flores8', 'A_clean'),
-         ('sent_vs_8', 'B_gated', 'A_flores8')]
+         ('sent_vs_8', 'B_gated', 'A_flores8'), ('five_vs_zero', 'A_clean', 'A_zero'),
+         ('sent_vs_zero', 'B_gated', 'A_zero')]
 
 
 def scores(model, condition):
