@@ -1,4 +1,4 @@
-"""Paired document bootstrap for differences in mean COMET-22.
+"""Paired bootstrap over English documents for differences in mean COMET-22.
 
 4B models come from the batch-size-1 rerun, Gemma models from their original runs.
 Usage: python replication/bootstrap.py
@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CTRL = ROOT / 'outputs/controlled-repeat'
 RUNS = {
     'qwen4b_base': CTRL, 'qwen4b_it': CTRL, 'afriqwen4b_base': CTRL, 'afriqwen4b_it': CTRL,
+    'afriqwen9b_base': CTRL, 'afriqwen9b_it_v1': CTRL,
     'gemma12b_it': ROOT / 'outputs/diagnostics/gemma12b-parser-v2/full',
     'gemma31b_base': ROOT / 'outputs/replication-medium/full',
 }
@@ -30,7 +31,9 @@ def scores(model, condition):
 def interval(diff, keys, samples=10000, seed=13):
     documents = collections.defaultdict(list)
     for key in keys:
-        documents[re.sub(r'-pe\d-\d+$', '', key)].append(diff[key])
+        # one cluster per English document; its three translations are not independent
+        english = re.sub(r'^\w+::|-pe\d-\d+$', '', key)
+        documents[re.sub(r'-(tur|ukr|vie)-', '-', english)].append(diff[key])
     units = [(sum(v), len(v)) for v in documents.values()]
     rng = random.Random(seed)
     means = []
