@@ -25,17 +25,26 @@ def interval(diff, keys, n=5000, seed=13):
 
 res = {'cells': {}, 'diffs': {}}
 for m in MODELS:
-    items, lang = {}, {}
+    items = {}
     for c in CONDS:
         p = D / f'{m}__{c}' / 'metrics-ssa.json'
         if not p.exists():
             continue
         j = json.loads(p.read_text(encoding='utf-8'))
         items[c] = {i['key']: i['ssa'] for i in j['per_item']}
-        for x in j['cells']:
-            res['cells'][f"{m}|{c}|{x['lang']}"] = x['ssa_comet']
+        if len(items[c]) != len(j['per_item']):
+            raise ValueError(f"Duplicate SSA-COMET keys in {p}")
     ref = D / f'{m}__A_clean' / 'metrics-africa.json'
     lg = {i['key']: i['lang'] for i in json.loads(ref.read_text(encoding='utf-8'))['per_item']}
+    for c, scores in items.items():
+        if scores.keys() != lg.keys():
+            raise ValueError(f"SSA-COMET keys differ from the reference for {m} {c}")
+        # Pool all domains by item, using the same population as paired differences.
+        groups = collections.defaultdict(list)
+        for key, score in scores.items():
+            groups[lg[key]].append(score)
+        for lang, values in groups.items():
+            res['cells'][f'{m}|{c}|{lang}'] = sum(values) / len(values)
     for name, x, y in PAIRS:
         if x in items and y in items:
             for l in LANGS + ['wiki']:
